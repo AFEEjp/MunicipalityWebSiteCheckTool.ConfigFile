@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.chiba.jp/shimin/shimin/jichi/public_comment.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-27T08:14:59.218207+00:00",
+  "updatedUtc": "2026-11-29T17:43:41.8057936+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -98,8 +98,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022d9b3-660fcec762606\u0022",
-    "lastModifiedUtc": "2026-11-24T03:01:15Z"
+    "eTag": "\u0022d847-6616bf8b9eb42\u0022",
+    "lastModifiedUtc": "2026-11-29T15:30:22Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-11-27T08:15:31.9049171+00:00",
+  "updatedUtc": "2026-11-29T17:44:28.555649+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -70,8 +70,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00220b29fba60f9737f00a0c2392c2b5fe1e-1-gzip\u0022",
-    "lastModifiedUtc": "2026-11-27T00:01:11Z"
+    "eTag": "\u0022dda8dedee9a6e60be1ea730de0f9213c-1-gzip\u0022",
+    "lastModifiedUtc": "2026-11-29T00:01:02Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

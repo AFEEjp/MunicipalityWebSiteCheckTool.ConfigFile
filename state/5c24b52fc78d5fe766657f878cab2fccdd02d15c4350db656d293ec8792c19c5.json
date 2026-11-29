@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.ehime.jp/page/7417.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-27T08:15:11.0035933+00:00",
+  "updatedUtc": "2026-11-29T17:43:59.1627616+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-11-26T16:06:51Z"
+    "lastModifiedUtc": "2026-11-29T16:06:42Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

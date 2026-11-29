@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.saga.lg.jp/list00726.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-27T08:14:57.0922606+00:00",
+  "updatedUtc": "2026-11-29T17:43:39.7552408+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022375940d9b67ddd1:0\u0022",
-    "lastModifiedUtc": "2026-11-26T15:00:17Z"
+    "eTag": "\u00229c555c804a7edd1:0\u0022",
+    "lastModifiedUtc": "2026-11-27T08:37:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
