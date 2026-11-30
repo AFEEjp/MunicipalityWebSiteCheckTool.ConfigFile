@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.arakawa.tokyo.jp/kouhou/publiccomment/boshu/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T00:02:47.2332552+00:00",
+  "updatedUtc": "2026-11-30T08:01:17.8399529+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00223f5f-6616bf79bb0c8\u0022",
-    "lastModifiedUtc": "2026-11-29T15:30:03Z"
+    "eTag": "\u00223eb9-661752ff1f8ea\u0022",
+    "lastModifiedUtc": "2026-11-30T02:30:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

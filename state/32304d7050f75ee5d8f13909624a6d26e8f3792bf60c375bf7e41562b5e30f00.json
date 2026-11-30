@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.gunma.jp/page/16405.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T00:02:57.6895696+00:00",
+  "updatedUtc": "2026-11-30T08:01:29.2252732+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -15,7 +15,7 @@
   ],
   "httpCache": {
     "eTag": "\u002298a9434d\u0022",
-    "lastModifiedUtc": "2026-11-29T17:08:39Z"
+    "lastModifiedUtc": "2026-11-24T17:08:38Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

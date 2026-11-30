@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.town.saitama-misato.lg.jp/news/0001.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T00:02:28.3367993+00:00",
+  "updatedUtc": "2026-11-30T08:00:56.323288+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00223617-66173177a8418\u0022",
-    "lastModifiedUtc": "2026-11-30T00:00:03Z"
+    "eTag": "\u00223617-66179cc14c1ed\u0022",
+    "lastModifiedUtc": "2026-11-30T08:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

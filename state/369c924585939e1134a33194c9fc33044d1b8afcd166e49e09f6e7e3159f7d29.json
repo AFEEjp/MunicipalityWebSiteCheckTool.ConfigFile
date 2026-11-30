@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kumamoto.jp/life/sub/7/index-2.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T00:02:50.1099986+00:00",
+  "updatedUtc": "2026-11-30T08:01:20.8032974+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00225f9d-661731cb7eec5\u0022",
-    "lastModifiedUtc": "2026-11-30T00:01:31Z"
+    "eTag": "\u00225f9d-661799af5dd68\u0022",
+    "lastModifiedUtc": "2026-11-30T07:46:19Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.nara.lg.jp/press/press.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-11-30T00:03:09.5482195+00:00",
+  "updatedUtc": "2026-11-30T08:01:42.3705623+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022b5ab-6613bc5d4fae2\u0022",
-    "lastModifiedUtc": "2026-11-27T06:00:10Z"
+    "eTag": "\u0022b7a7-661792b4046d6\u0022",
+    "lastModifiedUtc": "2026-11-30T07:15:04Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
