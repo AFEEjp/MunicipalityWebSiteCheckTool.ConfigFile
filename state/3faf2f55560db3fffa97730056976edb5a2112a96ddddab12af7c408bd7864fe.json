@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shizuoka.lg.jp/s3247/s007189.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T08:01:32.8081587+00:00",
+  "updatedUtc": "2026-11-30T21:19:08.1817591+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,11 +18,18 @@
       "firstUrl": "https://www.city.shizuoka.lg.jp/s6725/s01310025.html",
       "currentUrl": "https://www.city.shizuoka.lg.jp/s6725/s01310025.html",
       "firstSeenAt": "2026-09-17T04:48:31.9501271+00:00"
+    },
+    {
+      "key": "93425af55527ab042fe2dd8c9e19fed6",
+      "title": "第3期静岡市文化振興計画の中間案【文化政策課】",
+      "firstUrl": "https://www.city.shizuoka.lg.jp/s9635/s013791.html",
+      "currentUrl": "https://www.city.shizuoka.lg.jp/s9635/s013791.html",
+      "firstSeenAt": "2026-11-30T21:19:08.1841557+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002268c9-66135c44d1a6c\u0022",
-    "lastModifiedUtc": "2026-11-26T22:50:14Z"
+    "eTag": "\u00226897-6617f85866f9c\u0022",
+    "lastModifiedUtc": "2026-11-30T14:49:49Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

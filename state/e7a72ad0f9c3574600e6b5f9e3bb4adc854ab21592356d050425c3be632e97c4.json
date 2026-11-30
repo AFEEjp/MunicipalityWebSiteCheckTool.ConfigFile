@@ -2,12 +2,34 @@
   "version": 1,
   "feedUrl": "https://www.city.toshima.lg.jp/000/kuse/iken/publiccomment/bosyu/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T08:01:18.9630578+00:00",
+  "updatedUtc": "2026-11-30T21:18:57.383146+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "6d4ddf799eeb411273b3a03eb6f4074c",
+      "title": "「豊島区立男女平等推進センター条例の一部を改正する条例」（案）のパブリックコメントの実施について",
+      "firstUrl": "https://www.city.toshima.lg.jp/049/2610031624.html",
+      "currentUrl": "https://www.city.toshima.lg.jp/049/2610031624.html",
+      "firstSeenAt": "2026-11-30T21:18:57.3862861+00:00"
+    },
+    {
+      "key": "2f1df4b0dc618dc883e9f4adb1ee27e0",
+      "title": "「豊島区男女共同参画推進条例の一部を改正する条例」（案）のパブリックコメントの実施について",
+      "firstUrl": "https://www.city.toshima.lg.jp/049/2608301449.html",
+      "currentUrl": "https://www.city.toshima.lg.jp/049/2608301449.html",
+      "firstSeenAt": "2026-11-30T21:18:57.3865689+00:00"
+    },
+    {
+      "key": "5c3923e9194b36cdeb1692720c4294e1",
+      "title": "「としまジェンダー平等実現プラン（案）」に関する意見募集について",
+      "firstUrl": "https://www.city.toshima.lg.jp/049/2608301427.html",
+      "currentUrl": "https://www.city.toshima.lg.jp/049/2608301427.html",
+      "firstSeenAt": "2026-11-30T21:18:57.3866014+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u00223a09-6605a4e664989\u0022",
-    "lastModifiedUtc": "2026-11-16T01:00:38Z"
+    "eTag": "\u002240ba-6617fb31fcc21\u0022",
+    "lastModifiedUtc": "2026-11-30T15:02:34Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
