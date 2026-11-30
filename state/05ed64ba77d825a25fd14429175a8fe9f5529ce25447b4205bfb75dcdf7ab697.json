@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.ageo.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-11-29T17:44:30.3105966+00:00",
+  "updatedUtc": "2026-11-30T00:03:06.6107624+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002212139-6616dae5ca8f5\u0022",
-    "lastModifiedUtc": "2026-11-29T17:32:44Z"
+    "eTag": "\u002212139-66172eaa2084a\u0022",
+    "lastModifiedUtc": "2026-11-29T23:47:30Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
