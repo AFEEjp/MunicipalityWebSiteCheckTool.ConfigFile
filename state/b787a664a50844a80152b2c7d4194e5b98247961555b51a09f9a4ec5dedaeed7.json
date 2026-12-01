@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.aichi.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-11-30T21:19:20.4787454+00:00",
+  "updatedUtc": "2026-12-01T10:47:32.1156855+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "5925be46275691b7b72dede4c11b6e50",
+      "title": "「AICHI STARTUP BATTLE 2026」 ～ビジネスプランコンテストの観覧者を募集します！～",
+      "firstUrl": "https://www.pref.aichi.jp/press-release/startup-2026asb-02.html",
+      "currentUrl": "https://www.pref.aichi.jp/press-release/startup-2026asb-02.html",
+      "firstSeenAt": "2026-12-01T10:47:32.1166548+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u002214703-661849cb0f96c\u0022",
-    "lastModifiedUtc": "2026-11-30T20:54:12Z"
+    "eTag": "\u002214334-6619022089b1d\u0022",
+    "lastModifiedUtc": "2026-12-01T10:38:54Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

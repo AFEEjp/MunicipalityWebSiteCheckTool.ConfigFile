@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.saitama.lg.jp/news/news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-11-30T21:19:12.3045466+00:00",
+  "updatedUtc": "2026-12-01T10:47:26.0568425+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00223892-6617e9df629c8\u0022",
-    "lastModifiedUtc": "2026-11-30T13:45:04Z"
+    "eTag": "\u00223974-6618ca8418046\u0022",
+    "lastModifiedUtc": "2026-12-01T06:30:06Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/category/public-comment.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T21:19:06.1693607+00:00",
+  "updatedUtc": "2026-12-01T10:47:20.8526115+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00224c2e-6617317c425a1\u0022",
-    "lastModifiedUtc": "2026-11-30T00:00:08Z"
+    "eTag": "\u00224e1c-661865ebede4c\u0022",
+    "lastModifiedUtc": "2026-11-30T23:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

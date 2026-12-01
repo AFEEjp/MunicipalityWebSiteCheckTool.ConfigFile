@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.yamaguchi.lg.jp/rss/10/list6.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-11-30T21:19:16.0896909+00:00",
+  "updatedUtc": "2026-12-01T10:47:29.1542883+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00222e21-66184c391c805\u0022",
-    "lastModifiedUtc": "2026-11-30T21:05:04Z"
+    "eTag": "\u0022419c-6619012b9598b\u0022",
+    "lastModifiedUtc": "2026-12-01T10:34:37Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

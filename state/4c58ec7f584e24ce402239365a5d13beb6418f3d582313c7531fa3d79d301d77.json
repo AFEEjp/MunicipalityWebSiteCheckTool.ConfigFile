@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.adachi.tokyo.jp/ku/mado/p-comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T21:18:57.3507424+00:00",
+  "updatedUtc": "2026-12-01T10:47:11.966301+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022729b-66179612c783b\u0022",
-    "lastModifiedUtc": "2026-11-30T07:30:09Z"
+    "eTag": "\u002272bc-6618736b1692f\u0022",
+    "lastModifiedUtc": "2026-12-01T00:00:26Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.fuji.shizuoka.jp/shiseijoho/kocho/paburikkukomento/boshuuchuu/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-11-30T21:19:07.2632119+00:00",
+  "updatedUtc": "2026-12-01T10:47:20.6989401+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002287a6-6617fac4c58f7\u0022",
-    "lastModifiedUtc": "2026-11-30T15:00:39Z"
+    "eTag": "\u002287e0-6618ec07771cc\u0022",
+    "lastModifiedUtc": "2026-12-01T09:00:02Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

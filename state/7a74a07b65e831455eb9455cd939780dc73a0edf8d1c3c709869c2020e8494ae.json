@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.tokushima.lg.jp/file/rss/index.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-11-30T21:19:20.0736944+00:00",
+  "updatedUtc": "2026-12-01T10:47:31.3984244+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,10 +18,17 @@
       "firstUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318014",
       "currentUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318014",
       "firstSeenAt": "2026-11-26T04:59:11.9774214+00:00"
+    },
+    {
+      "key": "ce7b6e12c7575783fdc2219a7399cb56",
+      "title": "「児童福祉法による保育士の登録に関する事務に係る重点項目評価書（案）」に係るパブリックコメント実施結果について",
+      "firstUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308703/7318356",
+      "currentUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308703/7318356",
+      "firstSeenAt": "2026-12-01T10:47:31.3995571+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-11-30T21:00:03Z"
+    "lastModifiedUtc": "2026-12-01T10:30:04Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
