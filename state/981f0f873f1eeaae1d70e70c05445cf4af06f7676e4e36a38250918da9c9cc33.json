@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.yamanashi.jp/gyoukaku/public/gyoukaku/boshuchu.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-01T10:46:58.9788275+00:00",
+  "updatedUtc": "2026-12-02T08:53:46.1416699+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00223324-66106f76b6cbd\u0022",
-    "lastModifiedUtc": "2026-11-24T15:00:08Z"
+    "eTag": "\u00223490-66193c81a123c\u0022",
+    "lastModifiedUtc": "2026-12-01T15:00:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

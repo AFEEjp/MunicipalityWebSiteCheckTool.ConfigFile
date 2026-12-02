@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.ibaraki.jp/bosyu.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-01T10:47:38.0262914+00:00",
+  "updatedUtc": "2026-12-02T08:54:20.3390323+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00223e79-6618deaafeaa9\u0022",
-    "lastModifiedUtc": "2026-12-01T08:00:15Z"
+    "eTag": "\u00223bab-661a05b211841\u0022",
+    "lastModifiedUtc": "2026-12-02T06:00:11Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.pref.tottori.lg.jp/services/rdf/rss10/3902.ashx",
   "feedType": "rss",
-  "updatedUtc": "2026-12-01T10:47:40.0870002+00:00",
+  "updatedUtc": "2026-12-02T08:54:22.059074+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-01T10:46:47Z"
+    "lastModifiedUtc": "2026-12-02T08:54:21Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

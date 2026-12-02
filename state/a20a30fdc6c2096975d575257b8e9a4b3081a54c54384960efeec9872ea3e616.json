@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.miyazaki.lg.jp/kense/koho/p-comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-01T10:46:58.1420322+00:00",
+  "updatedUtc": "2026-12-02T08:53:45.0263864+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,6 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00226893-661295c7ffc1a\u0022",
     "lastModifiedUtc": "2026-11-26T08:02:13Z"
   },
   "consecutiveFailures": 0,

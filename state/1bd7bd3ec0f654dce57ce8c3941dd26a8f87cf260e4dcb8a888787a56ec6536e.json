@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.metro.tokyo.lg.jp/index.html/-/asset_publisher/knkg/rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-01T10:47:33.4964606+00:00",
+  "updatedUtc": "2026-12-02T08:54:15.738449+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,6 +11,13 @@
       "firstUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111702",
       "currentUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111702",
       "firstSeenAt": "2026-11-17T13:14:57.9987619+00:00"
+    },
+    {
+      "key": "9e59084a7766cbfa03dd6a599cf33cf9",
+      "title": "400字からエントリー可能なビジネスプランコンテスト TOKYO STARTUP GATEWAY 2026受賞者決定",
+      "firstUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120203",
+      "currentUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120203",
+      "firstSeenAt": "2026-12-02T08:54:15.7427379+00:00"
     }
   ],
   "httpCache": {},

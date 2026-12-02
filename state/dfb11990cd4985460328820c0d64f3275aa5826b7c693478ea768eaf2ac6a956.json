@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.katsushika.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-01T10:47:35.9497909+00:00",
+  "updatedUtc": "2026-12-02T08:54:17.9876917+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022107a9-6618e28a13b52\u0022",
-    "lastModifiedUtc": "2026-12-01T08:17:35Z"
+    "eTag": "\u00221088c-661a2432fe11e\u0022",
+    "lastModifiedUtc": "2026-12-02T08:16:40Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
