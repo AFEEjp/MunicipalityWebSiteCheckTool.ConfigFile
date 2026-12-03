@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2\u0026page_type=9",
   "feedType": "html",
-  "updatedUtc": "2026-12-02T08:54:07.8833707+00:00",
+  "updatedUtc": "2026-12-03T11:24:54.7653859+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -32,6 +32,13 @@
       "firstUrl": "https://www.pref.kagawa.lg.jp/kenmin/sankaku/topics/202611.html",
       "currentUrl": "https://www.pref.kagawa.lg.jp/kenmin/sankaku/topics/202611.html",
       "firstSeenAt": "2026-11-20T03:05:00.9906036+00:00"
+    },
+    {
+      "key": "f0ecc5cf367aac72d0a18ddfe32c34b1",
+      "title": "香川県アルコール健康障害・ギャンブル等依存症対策推進計画（案）に係るパブリック・コメントの実施予定",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/shogaifukushi/seishinhoken/20261127.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/shogaifukushi/seishinhoken/20261127.html",
+      "firstSeenAt": "2026-12-03T11:24:54.7678895+00:00"
     }
   ],
   "httpCache": {},

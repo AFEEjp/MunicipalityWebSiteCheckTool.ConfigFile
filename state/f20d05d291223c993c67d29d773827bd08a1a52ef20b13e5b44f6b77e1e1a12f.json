@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shinjuku.lg.jp/top_rss.rdf",
   "feedType": "rss",
-  "updatedUtc": "2026-12-02T08:54:16.4339848+00:00",
+  "updatedUtc": "2026-12-03T11:25:01.3196036+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00226b0fcb5d-3e87\u0022",
-    "lastModifiedUtc": "2026-12-02T07:40:13Z"
+    "eTag": "\u00226b11129a-3e87\u0022",
+    "lastModifiedUtc": "2026-12-03T06:56:26Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

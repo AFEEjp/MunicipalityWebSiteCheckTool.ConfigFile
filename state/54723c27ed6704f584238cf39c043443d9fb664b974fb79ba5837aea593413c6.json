@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.yamanashi.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-02T08:54:12.2848845+00:00",
+  "updatedUtc": "2026-12-03T11:24:58.7035938+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022224d-661a132cf996c\u0022",
-    "lastModifiedUtc": "2026-12-02T07:00:30Z"
+    "eTag": "\u002221b7-661b62a8aa39e\u0022",
+    "lastModifiedUtc": "2026-12-03T08:01:25Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

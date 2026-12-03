@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.suginami.tokyo.jp/kusei/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-02T08:54:16.8482023+00:00",
+  "updatedUtc": "2026-12-03T11:25:01.6406641+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022fb29-661a1313738d7\u0022",
-    "lastModifiedUtc": "2026-12-02T07:00:03Z"
+    "eTag": "\u0022fd66-661b7d2cae31b\u0022",
+    "lastModifiedUtc": "2026-12-03T10:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

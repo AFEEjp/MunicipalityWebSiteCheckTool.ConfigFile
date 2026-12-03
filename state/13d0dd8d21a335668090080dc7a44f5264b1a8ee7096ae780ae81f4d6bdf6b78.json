@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTLIST\u0026Mode=0",
   "feedType": "html",
-  "updatedUtc": "2026-12-02T08:53:38.6638126+00:00",
+  "updatedUtc": "2026-12-03T11:24:33.4631395+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {},
@@ -11,6 +11,10 @@
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
-    "consecutiveCount": 0
+    "currentFingerprint": "migration-link|ca95d89cf9ce3572ffe65db6701958174cbea2a9d7f513e7bd1606579e30dfe5",
+    "consecutiveCount": 1,
+    "lastReason": "migration-link",
+    "lastCandidateUrl": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
+    "lastConfidence": "medium"
   }
 }

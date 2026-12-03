@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.toyama.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-02T08:54:11.96394+00:00",
+  "updatedUtc": "2026-12-03T11:24:58.0679879+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "56b1f0b1a653ed46681743227a2b0df0",
+      "title": "とやまこども・若者みらいプラン ～少子化を乗り越え、希望が叶う未来へ～",
+      "firstUrl": "https://www.pref.toyama.jp/101721/shousikaplan07.html",
+      "currentUrl": "https://www.pref.toyama.jp/101721/shousikaplan07.html",
+      "firstSeenAt": "2026-12-03T11:24:58.0690901+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u002220f6-661a05b973812\u0022",
-    "lastModifiedUtc": "2026-12-02T06:00:19Z"
+    "eTag": "\u00222042-661b6fc226c67\u0022",
+    "lastModifiedUtc": "2026-12-03T09:00:02Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

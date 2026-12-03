@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.kochi.lg.jp/category/bunya/kenseijoho/public_comment/",
   "feedType": "html",
-  "updatedUtc": "2026-12-02T08:54:08.1955389+00:00",
+  "updatedUtc": "2026-12-03T11:24:55.6379152+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "b1a65b8dbcc4ebe56c265c7ea5a27076",
+      "title": "第２期高知県文化芸術振興ビジョン（案）について（意見公募期間：令和８年12月２日から令和９年１月８日まで）",
+      "firstUrl": "https://www.pref.kochi.lg.jp/doc/2026112700124/",
+      "currentUrl": "https://www.pref.kochi.lg.jp/doc/2026112700124/",
+      "firstSeenAt": "2026-12-03T11:24:55.6389603+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u00226b0fd984-718b\u0022",
-    "lastModifiedUtc": "2026-12-02T08:40:36Z"
+    "eTag": "\u00226b1119ca-7259\u0022",
+    "lastModifiedUtc": "2026-12-03T07:27:06Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.yamagata.jp/kensei/joho/kocho/publiccomment/boshuuchuu.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-02T08:53:45.0521918+00:00",
+  "updatedUtc": "2026-12-03T11:24:38.0169909+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00223140-6616bf7c5388a\u0022",
-    "lastModifiedUtc": "2026-11-29T15:30:06Z"
+    "eTag": "\u00223140-661b1542c091c\u0022",
+    "lastModifiedUtc": "2026-12-03T02:15:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
