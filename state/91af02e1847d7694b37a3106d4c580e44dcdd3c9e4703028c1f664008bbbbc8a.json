@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.tochigi.lg.jp/c05/pref/kouhou/paburikku/ichiran.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-03T11:24:47.3294521+00:00",
+  "updatedUtc": "2026-12-04T07:51:45.9967194+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "a31a16ccfec8a2bcd099dc54c0df531e",
+      "title": "栃木県依存症対策推進計画中間見直し版(案)",
+      "firstUrl": "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html",
+      "currentUrl": "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html",
+      "firstSeenAt": "2026-12-04T07:51:45.999238+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u00224b4b\u0022",
-    "lastModifiedUtc": "2026-11-27T00:35:26Z"
+    "eTag": "\u00224d22\u0022",
+    "lastModifiedUtc": "2026-12-03T13:35:14Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

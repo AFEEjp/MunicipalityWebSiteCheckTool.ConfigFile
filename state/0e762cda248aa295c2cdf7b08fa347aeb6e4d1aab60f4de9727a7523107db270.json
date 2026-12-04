@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2\u0026page_type=9",
   "feedType": "html",
-  "updatedUtc": "2026-12-03T11:24:54.7653859+00:00",
+  "updatedUtc": "2026-12-04T07:51:55.2489752+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -39,6 +39,20 @@
       "firstUrl": "https://www.pref.kagawa.lg.jp/shogaifukushi/seishinhoken/20261127.html",
       "currentUrl": "https://www.pref.kagawa.lg.jp/shogaifukushi/seishinhoken/20261127.html",
       "firstSeenAt": "2026-12-03T11:24:54.7678895+00:00"
+    },
+    {
+      "key": "71dec5978ab2d687a0f40ca1224cb0b6",
+      "title": "香川県人権教育・啓発に関する基本計画（改正素案）についてパブリック・コメント（意見公募）を実施します",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/dowaseisaku/keikaku/r8papukome2.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/dowaseisaku/keikaku/r8papukome2.html",
+      "firstSeenAt": "2026-12-04T07:51:55.2499477+00:00"
+    },
+    {
+      "key": "2ca61b0be7c78b80d92f0b5a3330b5a9",
+      "title": "第5次かがわ男女共同参画プラン（素案）についてパブリック・コメント（意見公募）を実施します",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/kenmin/sankaku/topics/20261204.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/kenmin/sankaku/topics/20261204.html",
+      "firstSeenAt": "2026-12-04T07:51:55.2500105+00:00"
     }
   ],
   "httpCache": {},

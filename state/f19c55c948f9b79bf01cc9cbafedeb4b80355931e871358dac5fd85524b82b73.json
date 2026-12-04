@@ -2,11 +2,19 @@
   "version": 1,
   "feedUrl": "https://www.pref.ehime.jp/rss/20/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-03T11:25:00.1054146+00:00",
+  "updatedUtc": "2026-12-04T07:52:01.6395292+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "82a6f1642323fed812f6a3835a28a527",
+      "title": "第3次愛媛県男女共同参画計画中間改定",
+      "firstUrl": "https://www.pref.ehime.jp/page/165014.html",
+      "currentUrl": "https://www.pref.ehime.jp/page/165014.html",
+      "firstSeenAt": "2026-12-04T07:52:01.6416287+00:00"
+    }
+  ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-03T11:17:48Z"
+    "lastModifiedUtc": "2026-12-04T07:36:45Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

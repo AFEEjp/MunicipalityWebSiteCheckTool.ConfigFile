@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.tochigi.lg.jp/c05/kensei/kouhou/hp/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-03T11:25:02.7283644+00:00",
+  "updatedUtc": "2026-12-04T07:52:06.3683111+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "a31a16ccfec8a2bcd099dc54c0df531e",
+      "title": "栃木県依存症対策推進計画中間見直し版（案）に対するパブリック・コメント（県民意見の募集）の実施について",
+      "firstUrl": "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html",
+      "currentUrl": "https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/sesaku/2026tochigikenizonsyoutaisakusuisinkeikaku-paburikku.html",
+      "firstSeenAt": "2026-12-04T07:52:06.3691885+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u002212ba9\u0022",
-    "lastModifiedUtc": "2026-12-03T07:35:18Z"
+    "eTag": "\u002212bc6\u0022",
+    "lastModifiedUtc": "2026-12-04T05:35:27Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.ota.tokyo.jp/oshirase/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-03T11:25:01.474532+00:00",
+  "updatedUtc": "2026-12-04T07:52:05.1053231+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-03T05:34:00Z"
+    "lastModifiedUtc": "2026-12-04T05:48:00Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
