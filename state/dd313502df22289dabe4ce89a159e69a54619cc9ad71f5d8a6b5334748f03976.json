@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kanagawa.jp/pub/list-2.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-04T07:51:48.9942667+00:00",
+  "updatedUtc": "2026-12-06T21:48:32.0763714+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-01T15:24:47Z"
+    "lastModifiedUtc": "2026-12-04T15:24:47Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

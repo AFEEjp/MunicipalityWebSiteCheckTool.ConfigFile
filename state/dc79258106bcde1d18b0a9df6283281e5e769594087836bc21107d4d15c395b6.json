@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.fujisawa.kanagawa.jp/soudanc2-1/shise/kocho/p-comment/jokyo/index7.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-04T07:51:51.8152514+00:00",
+  "updatedUtc": "2026-12-06T21:48:34.4257238+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00226011-661b4787e8944\u0022",
-    "lastModifiedUtc": "2026-12-03T06:00:03Z"
+    "eTag": "\u002260e4-661cbf0a4cc49\u0022",
+    "lastModifiedUtc": "2026-12-04T10:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

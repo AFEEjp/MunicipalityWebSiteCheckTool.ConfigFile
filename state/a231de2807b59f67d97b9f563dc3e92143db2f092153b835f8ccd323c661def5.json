@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.toyama.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-04T07:51:59.3049184+00:00",
+  "updatedUtc": "2026-12-06T21:48:45.6866767+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,11 +11,18 @@
       "firstUrl": "https://www.pref.toyama.jp/101721/shousikaplan07.html",
       "currentUrl": "https://www.pref.toyama.jp/101721/shousikaplan07.html",
       "firstSeenAt": "2026-12-03T11:24:58.0690901+00:00"
+    },
+    {
+      "key": "7459474d383da9063c14c0214d0ae501",
+      "title": "「未来へつなぐ、とやま文化芸術振興プラン（素案）」に対する意見募集について",
+      "firstUrl": "https://www.pref.toyama.jp/171801/202612pabukome.html",
+      "currentUrl": "https://www.pref.toyama.jp/171801/202612pabukome.html",
+      "firstSeenAt": "2026-12-06T21:48:45.6883161+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00221dcb-661c4301ce6ac\u0022",
-    "lastModifiedUtc": "2026-12-04T00:45:08Z"
+    "eTag": "\u00221e1a-661f8c8cf51c0\u0022",
+    "lastModifiedUtc": "2026-12-06T15:30:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

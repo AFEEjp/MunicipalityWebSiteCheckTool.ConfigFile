@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.fukuoka.lg.jp/data/open/rss/RSS_7354.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-04T07:52:07.8716114+00:00",
+  "updatedUtc": "2026-12-06T21:48:53.729372+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002233b-661bf5050414e-gzip\u0022",
-    "lastModifiedUtc": "2026-12-03T18:56:14Z"
+    "eTag": "\u002233b-661fbb453f3d9-gzip\u0022",
+    "lastModifiedUtc": "2026-12-06T18:59:10Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

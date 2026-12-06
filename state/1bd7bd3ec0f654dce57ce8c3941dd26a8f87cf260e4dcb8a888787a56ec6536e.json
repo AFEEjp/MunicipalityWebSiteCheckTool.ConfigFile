@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.metro.tokyo.lg.jp/index.html/-/asset_publisher/knkg/rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-04T07:52:03.2075211+00:00",
+  "updatedUtc": "2026-12-06T21:48:49.3325128+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,6 +18,13 @@
       "firstUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120203",
       "currentUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120203",
       "firstSeenAt": "2026-12-02T08:54:15.7427379+00:00"
+    },
+    {
+      "key": "82602fc8d967fb96b6302505d483e747",
+      "title": "「叶えたい」を支えたい ショートドラマを公開！ 結婚後のライフプランに不安を感じる若者の一歩を後押し",
+      "firstUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120406",
+      "currentUrl": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120406",
+      "firstSeenAt": "2026-12-06T21:48:49.3343743+00:00"
     }
   ],
   "httpCache": {},

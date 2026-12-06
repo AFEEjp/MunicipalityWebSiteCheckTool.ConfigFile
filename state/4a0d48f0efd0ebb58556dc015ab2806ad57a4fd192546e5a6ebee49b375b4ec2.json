@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.yokohama.lg.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-04T07:52:07.0721167+00:00",
+  "updatedUtc": "2026-12-06T21:48:53.0419509+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00221b711-661ca0e289a9f\u0022",
-    "lastModifiedUtc": "2026-12-04T07:45:09Z"
+    "eTag": "\u00221b7c3-661fe06138feb\u0022",
+    "lastModifiedUtc": "2026-12-06T21:45:11Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

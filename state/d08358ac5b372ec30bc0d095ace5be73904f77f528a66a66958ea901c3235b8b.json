@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.hino.lg.jp/publiccomment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-04T07:51:39.5934358+00:00",
+  "updatedUtc": "2026-12-06T21:48:21.4749206+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -49,8 +49,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022bae5-661c8b142c0b0\u0022",
-    "lastModifiedUtc": "2026-12-04T06:07:35Z"
+    "eTag": "\u0022bae5-661f8899fd140\u0022",
+    "lastModifiedUtc": "2026-12-06T15:12:29Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
