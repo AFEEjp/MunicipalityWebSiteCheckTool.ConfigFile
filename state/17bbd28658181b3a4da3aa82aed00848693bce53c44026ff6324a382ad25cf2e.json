@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.tokyo-nakano.lg.jp/allNewsList.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-06T21:48:18.3290028+00:00",
+  "updatedUtc": "2026-12-07T03:22:43.2189131+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-06T21:30:03Z"
+    "lastModifiedUtc": "2026-12-07T03:00:00Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
@@ -22,7 +22,7 @@
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
     "currentFingerprint": "migration-link|857d5e83c1b4bee62a55f95b1749458b761f19ed683a238886617a81c947d7e7",
-    "consecutiveCount": 2,
+    "consecutiveCount": 3,
     "lastReason": "migration-link",
     "lastCandidateUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/kousou/heiwaseibi.html",
     "lastConfidence": "medium",

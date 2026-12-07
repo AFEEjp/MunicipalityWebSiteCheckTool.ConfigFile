@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.miyagi.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-06T21:48:44.0747848+00:00",
+  "updatedUtc": "2026-12-07T03:23:01.3952857+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00221cb4-661d0907a8133\u0022",
-    "lastModifiedUtc": "2026-12-04T15:31:05Z"
+    "eTag": "\u00221ef0-66201cb97e8f2\u0022",
+    "lastModifiedUtc": "2026-12-07T02:15:10Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

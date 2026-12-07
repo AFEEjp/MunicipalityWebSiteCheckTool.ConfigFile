@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.yamato.lg.jp/gyosei/shiseijoho/shiminsanka/publiccomment/7752.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-06T21:48:32.6952174+00:00",
+  "updatedUtc": "2026-12-07T03:22:52.7286856+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,14 +21,17 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00226b0d9204-e6f4\u0022",
-    "lastModifiedUtc": "2026-11-30T15:11:00Z"
+    "eTag": "\u00226b15efeb-e68e\u0022",
+    "lastModifiedUtc": "2026-12-06T23:29:47Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
-    "consecutiveCount": 0
+    "currentFingerprint": "migration-text-only|94c583512414a97150d1ee66ab55542fc9d54c1714a0f4471fe68f07b0519c8b",
+    "consecutiveCount": 1,
+    "lastReason": "migration-text-only",
+    "lastConfidence": "low"
   }
 }

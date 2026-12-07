@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.wakayama.lg.jp/whatsnew/news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-06T21:48:43.3986181+00:00",
+  "updatedUtc": "2026-12-07T03:23:00.6567169+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00222e7c0-661f863cfe0e6\u0022",
-    "lastModifiedUtc": "2026-12-06T15:01:54Z"
+    "eTag": "\u00222e7c0-6620272f64921\u0022",
+    "lastModifiedUtc": "2026-12-07T03:01:58Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
