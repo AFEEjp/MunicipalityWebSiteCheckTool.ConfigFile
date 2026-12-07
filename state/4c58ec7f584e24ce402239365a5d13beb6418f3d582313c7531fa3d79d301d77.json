@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.adachi.tokyo.jp/ku/mado/p-comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-07T03:22:50.4658531+00:00",
+  "updatedUtc": "2026-12-07T15:06:00.3656908+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,11 +18,18 @@
       "firstUrl": "https://www.city.adachi.tokyo.jp/somu/dai2jijinkenshishin-publiccomment.html",
       "currentUrl": "https://www.city.adachi.tokyo.jp/somu/dai2jijinkenshishin-publiccomment.html",
       "firstSeenAt": "2026-09-17T04:48:21.6826573+00:00"
+    },
+    {
+      "key": "63fd9a9ceb3752e604bcafe762292b40",
+      "title": "足立区放課後子ども総合プラン（案）",
+      "firstUrl": "https://www.city.adachi.tokyo.jp/seshonen/08publiccomment.html",
+      "currentUrl": "https://www.city.adachi.tokyo.jp/seshonen/08publiccomment.html",
+      "firstSeenAt": "2026-12-07T15:06:00.369559+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002272bc-6618736b1692f\u0022",
-    "lastModifiedUtc": "2026-12-01T00:00:26Z"
+    "eTag": "\u0022738f-6620484ea7c15\u0022",
+    "lastModifiedUtc": "2026-12-07T05:30:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

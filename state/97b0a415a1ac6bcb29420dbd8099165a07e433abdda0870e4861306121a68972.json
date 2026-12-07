@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.koto.lg.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-07T03:23:06.5929276+00:00",
+  "updatedUtc": "2026-12-07T15:06:14.0731839+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022417e-662026ca70cfb\u0022",
-    "lastModifiedUtc": "2026-12-07T03:00:12Z"
+    "eTag": "\u002241ca-6620773cd97bf\u0022",
+    "lastModifiedUtc": "2026-12-07T09:00:07Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

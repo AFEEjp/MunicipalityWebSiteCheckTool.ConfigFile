@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.city.adachi.tokyo.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-07T03:23:07.1332784+00:00",
+  "updatedUtc": "2026-12-07T15:06:14.5266666+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "63fd9a9ceb3752e604bcafe762292b40",
+      "title": "足立区放課後子ども総合プラン（案）",
+      "firstUrl": "https://www.city.adachi.tokyo.jp/seshonen/08publiccomment.html",
+      "currentUrl": "https://www.city.adachi.tokyo.jp/seshonen/08publiccomment.html",
+      "firstSeenAt": "2026-12-07T15:06:14.5289647+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u002211f3e-662026cc598d1\u0022",
-    "lastModifiedUtc": "2026-12-07T03:00:14Z"
+    "eTag": "\u002211e31-6620c7c018383\u0022",
+    "lastModifiedUtc": "2026-12-07T15:00:19Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
