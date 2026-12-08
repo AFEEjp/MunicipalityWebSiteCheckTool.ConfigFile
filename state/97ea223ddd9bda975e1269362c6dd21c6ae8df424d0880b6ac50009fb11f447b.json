@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.aomori.lg.jp/rss/feed.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-07T15:06:16.1611067+00:00",
+  "updatedUtc": "2026-12-08T04:17:40.2703639+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,10 +18,17 @@
       "firstUrl": "http://www.pref.aomori.lg.jp//soshiki/kodomo/kenmin/dai6ji_danjoplan_public_comment_00.html?ref=rss",
       "currentUrl": "http://www.pref.aomori.lg.jp//soshiki/kodomo/kenmin/dai6ji_danjoplan_public_comment_00.html?ref=rss",
       "firstSeenAt": "2026-10-08T01:53:49.5939186+00:00"
+    },
+    {
+      "key": "99367e0a1db1e3e37910fdc13ecafbc3",
+      "title": "第5次青森県消費生活基本計画（原案）についての意見募集 [地域生活文化課 12月8日]",
+      "firstUrl": "http://www.pref.aomori.lg.jp//soshiki/kotsu/seikatsu/shohi-keikaku_public-comment.html?ref=rss",
+      "currentUrl": "http://www.pref.aomori.lg.jp//soshiki/kotsu/seikatsu/shohi-keikaku_public-comment.html?ref=rss",
+      "firstSeenAt": "2026-12-08T04:17:40.2721003+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-07T15:00:20Z"
+    "lastModifiedUtc": "2026-12-08T04:00:17Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

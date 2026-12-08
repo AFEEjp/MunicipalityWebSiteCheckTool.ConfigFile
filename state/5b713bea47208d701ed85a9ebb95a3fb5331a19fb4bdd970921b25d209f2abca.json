@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.fukuoka.lg.jp/shisei/iken-teian/publiccomment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-07T15:06:05.2885874+00:00",
+  "updatedUtc": "2026-12-08T04:17:27.139145+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ae65-661fb97e266ec-gzip\u0022",
-    "lastModifiedUtc": "2026-12-06T18:51:13Z"
+    "eTag": "\u0022ae65-6620fb69a099b-gzip\u0022",
+    "lastModifiedUtc": "2026-12-07T18:51:27Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

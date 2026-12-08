@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.niigata.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-07T15:06:12.3422966+00:00",
+  "updatedUtc": "2026-12-08T04:17:35.4967082+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,11 +18,18 @@
       "firstUrl": "https://www.pref.niigata.lg.jp/sec/bunka/kinseikindaikekka.html",
       "currentUrl": "https://www.pref.niigata.lg.jp/sec/bunka/kinseikindaikekka.html",
       "firstSeenAt": "2026-11-20T03:05:12.08114+00:00"
+    },
+    {
+      "key": "27d0fc4ba7d1e62d1cccc74115371df2",
+      "title": "こども・若者会議 皆様の意見にお答えします！",
+      "firstUrl": "https://www.pref.niigata.lg.jp/sec/kodomokatei/kodomo-wakamono-kaigi2026.html",
+      "currentUrl": "https://www.pref.niigata.lg.jp/sec/kodomokatei/kodomo-wakamono-kaigi2026.html",
+      "firstSeenAt": "2026-12-08T04:17:35.5004761+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ac41-6620c4e48e351-gzip\u0022",
-    "lastModifiedUtc": "2026-12-07T14:47:32Z"
+    "eTag": "\u0022ace4-6621769aeeb25-gzip\u0022",
+    "lastModifiedUtc": "2026-12-08T04:02:37Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
