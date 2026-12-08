@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.osaka.lg.jp/main/rss/rss.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-08T04:17:33.0717958+00:00",
+  "updatedUtc": "2026-12-08T16:38:22.7162679+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-08T04:02:09Z"
+    "lastModifiedUtc": "2026-12-08T16:02:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

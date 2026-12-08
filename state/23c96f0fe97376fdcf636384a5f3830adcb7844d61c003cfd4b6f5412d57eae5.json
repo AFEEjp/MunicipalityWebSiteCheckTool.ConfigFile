@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.itabashi.tokyo.jp/kusei/publiccomment/1045415.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-08T04:17:19.7297533+00:00",
+  "updatedUtc": "2026-12-08T16:38:07.6967356+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022672c-662169b30f484\u0022",
-    "lastModifiedUtc": "2026-12-08T03:04:52Z"
+    "eTag": "\u0022672c-66220bd35f349\u0022",
+    "lastModifiedUtc": "2026-12-08T15:10:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

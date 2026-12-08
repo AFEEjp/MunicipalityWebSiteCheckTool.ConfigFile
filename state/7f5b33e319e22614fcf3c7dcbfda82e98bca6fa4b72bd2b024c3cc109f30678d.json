@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagoshima.jp/saishin/saishin.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-08T04:17:42.1866841+00:00",
+  "updatedUtc": "2026-12-08T16:38:29.5096953+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00222052-66215b669993b\u0022",
-    "lastModifiedUtc": "2026-12-08T02:00:54Z"
+    "eTag": "\u002221ab-6621ac363bc14\u0022",
+    "lastModifiedUtc": "2026-12-08T08:02:27Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

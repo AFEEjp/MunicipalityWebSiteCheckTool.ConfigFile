@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.iwate.jp/public_comment/1097882/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-08T04:17:15.1811176+00:00",
+  "updatedUtc": "2026-12-08T16:38:03.2889917+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -70,11 +70,18 @@
       "firstUrl": "https://www.pref.iwate.jp/public_comment/1097882/1103427.html",
       "currentUrl": "https://www.pref.iwate.jp/public_comment/1097882/1103427.html",
       "firstSeenAt": "2026-11-26T23:46:48.9425633+00:00"
+    },
+    {
+      "key": "cefd738b825d35bdcec14ffae8416704",
+      "title": "岩手県知的財産活用推進プランの改訂（素案）についての意見募集",
+      "firstUrl": "https://www.pref.iwate.jp/public_comment/1097882/1103575.html",
+      "currentUrl": "https://www.pref.iwate.jp/public_comment/1097882/1103575.html",
+      "firstSeenAt": "2026-12-08T16:38:03.2982707+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022a6d9-66216db209033\u0022",
-    "lastModifiedUtc": "2026-12-08T03:22:45Z"
+    "eTag": "\u0022af64-66220f9ad40cd\u0022",
+    "lastModifiedUtc": "2026-12-08T15:27:07Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

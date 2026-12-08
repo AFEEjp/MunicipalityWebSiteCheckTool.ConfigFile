@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.osaka.lg.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-08T04:17:32.3686659+00:00",
+  "updatedUtc": "2026-12-08T16:38:22.0640279+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00229d5e-6620419c3c176\u0022",
-    "lastModifiedUtc": "2026-12-07T05:00:11Z"
+    "eTag": "\u00229dbe-66218446177dd\u0022",
+    "lastModifiedUtc": "2026-12-08T05:03:46Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

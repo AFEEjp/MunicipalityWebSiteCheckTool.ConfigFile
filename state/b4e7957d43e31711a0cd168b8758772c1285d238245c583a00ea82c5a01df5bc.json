@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.shimane.lg.jp/admin/seisaku/koho/come/",
   "feedType": "html",
-  "updatedUtc": "2026-12-08T04:17:14.9182612+00:00",
+  "updatedUtc": "2026-12-08T16:38:03.957019+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "23638b22b6202562013cd505c0c87698",
+      "title": "第５次島根県男女共同参画計画（素案）（12月8日～1月7日・女性活躍推進課）",
+      "firstUrl": "https://www.pref.shimane.lg.jp/josei_katsuyaku/",
+      "currentUrl": "https://www.pref.shimane.lg.jp/josei_katsuyaku/",
+      "firstSeenAt": "2026-12-08T16:38:03.9590116+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u00223244b-66143b27994b7\u0022",
-    "lastModifiedUtc": "2026-11-27T15:27:25Z"
+    "eTag": "\u0022325b6-6622098f9241e\u0022",
+    "lastModifiedUtc": "2026-12-08T15:00:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

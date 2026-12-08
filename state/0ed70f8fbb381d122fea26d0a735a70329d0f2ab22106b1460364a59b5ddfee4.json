@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.katsushika.lg.jp/opinions/1009924.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-08T04:17:21.6809757+00:00",
+  "updatedUtc": "2026-12-08T16:38:11.2723217+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,11 +18,18 @@
       "firstUrl": "https://www.city.katsushika.lg.jp/information/1000084/1006015/1033122/1033162.html",
       "currentUrl": "https://www.city.katsushika.lg.jp/information/1000084/1006015/1033122/1033162.html",
       "firstSeenAt": "2026-09-17T04:48:20.29127+00:00"
+    },
+    {
+      "key": "14bfd8a76dbce6cddd7c1723918a1f47",
+      "title": "葛飾区男女平等推進計画（第7次）（素案）へのご意見をお寄せください詳細はこちらをご覧ください。",
+      "firstUrl": "https://www.city.katsushika.lg.jp/information/1000084/1006016/1044215/index.html",
+      "currentUrl": "https://www.city.katsushika.lg.jp/information/1000084/1006016/1044215/index.html",
+      "firstSeenAt": "2026-12-08T16:38:11.2747581+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022c2de-66216c72625f4\u0022",
-    "lastModifiedUtc": "2026-12-08T03:17:10Z"
+    "eTag": "\u0022f2a4-66220d728c636\u0022",
+    "lastModifiedUtc": "2026-12-08T15:17:28Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.sagamihara.kanagawa.jp/rss.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-08T04:17:38.6925639+00:00",
+  "updatedUtc": "2026-12-08T16:38:28.400651+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,11 +18,18 @@
       "firstUrl": "https://www.city.sagamihara.kanagawa.jp/shisei/1026875/shisei_sanka/pubcome/1005071/1036274.html",
       "currentUrl": "https://www.city.sagamihara.kanagawa.jp/shisei/1026875/shisei_sanka/pubcome/1005071/1036274.html",
       "firstSeenAt": "2026-09-30T19:18:57.2909939+00:00"
+    },
+    {
+      "key": "a1fafea16674831090a9bd6ba410445b",
+      "title": "令和8年度「さがみはら 子ども・若者応援プラン」成果指標に係るアンケート調査業務委託に係る条件付き一般競争入札の実施について",
+      "firstUrl": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036744.html",
+      "currentUrl": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036744.html",
+      "firstSeenAt": "2026-12-08T16:38:28.4025352+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002210ea9-6620cbd6a5e0a\u0022",
-    "lastModifiedUtc": "2026-12-07T15:18:37Z"
+    "eTag": "\u002210c05-66220dd2890a4\u0022",
+    "lastModifiedUtc": "2026-12-08T15:19:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
