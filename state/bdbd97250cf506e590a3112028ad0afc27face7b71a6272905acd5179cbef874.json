@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://com.city.okayama.jp/cmsform/form_list.php?cd=2",
   "feedType": "html",
-  "updatedUtc": "2026-12-08T16:38:03.8412971+00:00",
+  "updatedUtc": "2026-12-09T02:32:03.970293+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,6 +11,13 @@
       "firstUrl": "https://com.city.okayama.jp/cmsform/enquete.php?id=959",
       "currentUrl": "https://com.city.okayama.jp/cmsform/enquete.php?id=959",
       "firstSeenAt": "2026-11-24T05:57:44.0983394+00:00"
+    },
+    {
+      "key": "5c7e6446e4242e6f18dcce5ae803a69a",
+      "title": "第２期岡山市文化芸術推進計画（素案）への意見募集（パブリックコメント）",
+      "firstUrl": "https://com.city.okayama.jp/cmsform/enquete.php?id=987",
+      "currentUrl": "https://com.city.okayama.jp/cmsform/enquete.php?id=987",
+      "firstSeenAt": "2026-12-09T02:32:03.9706958+00:00"
     }
   ],
   "httpCache": {},

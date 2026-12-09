@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.okayama.jp/rss/rss_topics_shisei.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-08T16:38:24.6305657+00:00",
+  "updatedUtc": "2026-12-09T02:32:34.6224985+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,10 +11,17 @@
       "firstUrl": "https://www.city.okayama.jp/gikai/0000086219.html",
       "currentUrl": "https://www.city.okayama.jp/gikai/0000086219.html",
       "firstSeenAt": "2026-11-25T12:43:05.8978156+00:00"
+    },
+    {
+      "key": "28c724d9db8a4448bcdd77c7d1b930e3",
+      "title": "第２期岡山市文化芸術推進計画（素案）への意見募集（パブリックコメント）（令和８年12月9日から令和９年１月７日まで）",
+      "firstUrl": "https://www.city.okayama.jp/shisei/0000087545.html",
+      "currentUrl": "https://www.city.okayama.jp/shisei/0000087545.html",
+      "firstSeenAt": "2026-12-09T02:32:34.6235929+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-08T15:34:43Z"
+    "lastModifiedUtc": "2026-12-09T02:04:17Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

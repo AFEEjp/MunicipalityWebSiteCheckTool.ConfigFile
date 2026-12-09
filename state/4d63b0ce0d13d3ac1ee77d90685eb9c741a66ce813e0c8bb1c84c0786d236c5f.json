@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.saitama.lg.jp/news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-08T16:38:21.2611331+00:00",
+  "updatedUtc": "2026-12-09T02:32:28.5753181+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022819ac-8cb-662209b61577f\u0022",
-    "lastModifiedUtc": "2026-12-08T15:00:45Z"
+    "eTag": "\u0022819ac-961-6622a21e1487e\u0022",
+    "lastModifiedUtc": "2026-12-09T02:22:36Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
