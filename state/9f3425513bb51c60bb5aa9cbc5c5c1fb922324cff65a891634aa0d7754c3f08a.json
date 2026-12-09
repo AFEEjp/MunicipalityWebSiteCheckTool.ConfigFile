@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://web.pref.hyogo.lg.jp/topics.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-09T02:32:26.5647112+00:00",
+  "updatedUtc": "2026-12-09T16:26:33.8202998+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00221e8a-6622a3a18019d\u0022",
-    "lastModifiedUtc": "2026-12-09T02:29:23Z"
+    "eTag": "\u00221e8a-66234b86b59c7\u0022",
+    "lastModifiedUtc": "2026-12-09T15:00:32Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

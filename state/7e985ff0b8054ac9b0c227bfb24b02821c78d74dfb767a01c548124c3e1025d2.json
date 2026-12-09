@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukushima.lg.jp/sec/01010e/koucho-public2026.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-09T02:32:20.6728157+00:00",
+  "updatedUtc": "2026-12-09T16:26:28.9378564+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00224610-662212513df2e\u0022",
-    "lastModifiedUtc": "2026-12-08T15:39:15Z"
+    "eTag": "\u00224610-662354347d6d9\u0022",
+    "lastModifiedUtc": "2026-12-09T15:39:21Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

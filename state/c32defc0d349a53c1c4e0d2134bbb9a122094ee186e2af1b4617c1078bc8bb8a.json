@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.kumamoto.jp/kiji003283/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-09T02:32:16.3661774+00:00",
+  "updatedUtc": "2026-12-09T16:26:25.1039161+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002245dd8e142787dd1:0\u0022",
-    "lastModifiedUtc": "2026-12-08T15:16:20Z"
+    "eTag": "\u0022a9348375f087dd1:0\u0022",
+    "lastModifiedUtc": "2026-12-09T15:17:52Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.niigata.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-09T02:32:35.6092715+00:00",
+  "updatedUtc": "2026-12-09T16:26:39.6695653+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -25,11 +25,18 @@
       "firstUrl": "https://www.pref.niigata.lg.jp/sec/kodomokatei/kodomo-wakamono-kaigi2026.html",
       "currentUrl": "https://www.pref.niigata.lg.jp/sec/kodomokatei/kodomo-wakamono-kaigi2026.html",
       "firstSeenAt": "2026-12-08T04:17:35.5004761+00:00"
+    },
+    {
+      "key": "8acd33cd4b32196235b2437a699cf667",
+      "title": "「第5次男女共同参画計画（男女平等推進プラン）」素案についてご意見を募集します",
+      "firstUrl": "https://www.pref.niigata.lg.jp/sec/seisaku/danjyokeikakusoan.html",
+      "currentUrl": "https://www.pref.niigata.lg.jp/sec/seisaku/danjyokeikakusoan.html",
+      "firstSeenAt": "2026-12-09T16:26:39.6730831+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022b1fc-6622a0fca0672-gzip\u0022",
-    "lastModifiedUtc": "2026-12-09T02:17:33Z"
+    "eTag": "\u0022b5b8-66235cbdc8ea6-gzip\u0022",
+    "lastModifiedUtc": "2026-12-09T16:17:33Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
