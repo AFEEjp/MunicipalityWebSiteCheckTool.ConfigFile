@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.shizuoka.jp/kensei/gyoseikaikaku/johokokai/1002310/1067293/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-09T16:26:30.6920533+00:00",
+  "updatedUtc": "2026-12-10T06:47:54.9392105+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002267ba-6623532ac59fc\u0022",
-    "lastModifiedUtc": "2026-12-09T15:34:43Z"
+    "eTag": "\u002267ba-6623f4d1158f1\u0022",
+    "lastModifiedUtc": "2026-12-10T03:37:55Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

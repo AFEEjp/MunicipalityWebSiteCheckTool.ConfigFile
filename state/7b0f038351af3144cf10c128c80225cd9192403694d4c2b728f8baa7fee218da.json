@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.tochigi.lg.jp/c05/kensei/kouhou/hp/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-09T16:26:42.7581866+00:00",
+  "updatedUtc": "2026-12-10T06:48:04.5569719+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002212d5d\u0022",
-    "lastModifiedUtc": "2026-12-09T13:35:38Z"
+    "eTag": "\u002212c94\u0022",
+    "lastModifiedUtc": "2026-12-10T05:35:17Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

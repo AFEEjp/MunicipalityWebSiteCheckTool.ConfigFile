@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-09T16:26:34.2902348+00:00",
+  "updatedUtc": "2026-12-10T06:47:57.3077329+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -74,11 +74,18 @@
       "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000249\u0026Mode=0",
       "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000249\u0026Mode=0",
       "firstSeenAt": "2026-12-04T07:51:56.9076838+00:00"
+    },
+    {
+      "key": "19ae1f8e67c4b28a041dadbb10600c23",
+      "title": "デジタルガバナンス・コード4.0～AI時代における企業価値向上に向けて～（案）に対する意見公募要領について",
+      "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=595320129\u0026Mode=0",
+      "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=595320129\u0026Mode=0",
+      "firstSeenAt": "2026-12-10T06:47:57.3117815+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022508dfbf83498fee18d2287112313963a-1\u0022",
-    "lastModifiedUtc": "2026-12-09T00:01:02Z"
+    "eTag": "\u0022d1aec7cc9b03c04aa55fe09c6423a630-1-gzip\u0022",
+    "lastModifiedUtc": "2026-12-10T00:01:22Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

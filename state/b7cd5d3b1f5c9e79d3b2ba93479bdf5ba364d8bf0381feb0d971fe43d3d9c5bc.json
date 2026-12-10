@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.toshima.lg.jp/oshirase/oshirase.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-09T16:26:42.4895282+00:00",
+  "updatedUtc": "2026-12-10T06:48:04.3927867+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00222360-6622d2dc1b2f5\u0022",
-    "lastModifiedUtc": "2026-12-09T06:00:40Z"
+    "eTag": "\u00222303-6623ec703d29d\u0022",
+    "lastModifiedUtc": "2026-12-10T03:00:26Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

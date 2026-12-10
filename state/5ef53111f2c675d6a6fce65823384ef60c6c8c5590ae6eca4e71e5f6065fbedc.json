@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.fujisawa.kanagawa.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-09T16:26:43.5841604+00:00",
+  "updatedUtc": "2026-12-10T06:48:05.1214173+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00221e49-66235225d813a\u0022",
-    "lastModifiedUtc": "2026-12-09T15:30:09Z"
+    "eTag": "\u00221e49-6623ec5dc5dff\u0022",
+    "lastModifiedUtc": "2026-12-10T03:00:07Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

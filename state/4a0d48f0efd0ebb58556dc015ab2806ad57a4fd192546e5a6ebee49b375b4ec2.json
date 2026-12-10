@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.yokohama.lg.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-09T16:26:43.4170559+00:00",
+  "updatedUtc": "2026-12-10T06:48:04.9848843+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,11 +11,18 @@
       "firstUrl": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/shimin/2026/1005kdkbnr.html",
       "currentUrl": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/shimin/2026/1005kdkbnr.html",
       "firstSeenAt": "2026-10-05T06:57:47.9293956+00:00"
+    },
+    {
+      "key": "60426853f01342cafc4c49069f69abd6",
+      "title": "【記者発表】第３期横浜市こどもの貧困対策に関する計画素案について市民の皆様からのご意見を募集します",
+      "firstUrl": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kodomo/2026/1210kodomonohinkon.html",
+      "currentUrl": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/kodomo/2026/1210kodomonohinkon.html",
+      "firstSeenAt": "2026-12-10T06:48:04.9865564+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00221ba0f-6623557f84a86\u0022",
-    "lastModifiedUtc": "2026-12-09T15:45:08Z"
+    "eTag": "\u00221bdda-66241eaac3394\u0022",
+    "lastModifiedUtc": "2026-12-10T06:45:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

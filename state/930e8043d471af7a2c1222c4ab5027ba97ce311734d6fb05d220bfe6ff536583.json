@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.ishikawa.lg.jp/kensei/koho/publiccomment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-09T16:26:24.6079317+00:00",
+  "updatedUtc": "2026-12-10T06:47:51.164268+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022787e-661bc0445bfc3\u0022",
-    "lastModifiedUtc": "2026-12-03T15:00:13Z"
+    "eTag": "\u00227952-6623c41e841a2\u0022",
+    "lastModifiedUtc": "2026-12-10T00:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
