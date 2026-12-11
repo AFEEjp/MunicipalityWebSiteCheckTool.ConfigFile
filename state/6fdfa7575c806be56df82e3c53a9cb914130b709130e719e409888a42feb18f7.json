@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.city.shizuoka.lg.jp/oshirase.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-11T00:00:49.4912649+00:00",
+  "updatedUtc": "2026-12-11T15:00:06.1734736+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "ca0a56944a71854554a8d791a9298a9e",
+      "title": "「（仮称）静岡市こども計画（案）」に関する意見募集（パブリックコメント）",
+      "firstUrl": "https://www.city.shizuoka.lg.jp/s5783/s013096.html",
+      "currentUrl": "https://www.city.shizuoka.lg.jp/s5783/s013096.html",
+      "firstSeenAt": "2026-12-11T15:00:06.1763426+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u00229027-662483eec351d\u0022",
-    "lastModifiedUtc": "2026-12-10T14:18:13Z"
+    "eTag": "\u002291e1-662575dbc42c2\u0022",
+    "lastModifiedUtc": "2026-12-11T08:20:34Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.iwate.jp/public_comment/1097882/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-11T00:00:25.0877643+00:00",
+  "updatedUtc": "2026-12-11T14:59:31.0839523+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -80,8 +80,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022b440-6624fdaa5416f\u0022",
-    "lastModifiedUtc": "2026-12-10T23:22:50Z"
+    "eTag": "\u0022b53a-66259e5eccd3a\u0022",
+    "lastModifiedUtc": "2026-12-11T11:21:49Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

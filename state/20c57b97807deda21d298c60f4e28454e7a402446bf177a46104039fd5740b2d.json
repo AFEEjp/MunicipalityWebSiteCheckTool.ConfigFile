@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.koganei.lg.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-11T00:00:46.5002095+00:00",
+  "updatedUtc": "2026-12-11T15:00:01.8660707+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-10T15:30:03Z"
+    "lastModifiedUtc": "2026-12-11T07:46:28Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

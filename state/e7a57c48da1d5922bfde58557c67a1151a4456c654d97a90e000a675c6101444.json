@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.chiyoda.lg.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-11T00:00:45.5516883+00:00",
+  "updatedUtc": "2026-12-11T15:00:00.2128727+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00229d32-66225a2df72e3\u0022",
-    "lastModifiedUtc": "2026-12-08T21:00:46Z"
+    "eTag": "\u00229db7-66256ded8503e\u0022",
+    "lastModifiedUtc": "2026-12-11T07:45:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
