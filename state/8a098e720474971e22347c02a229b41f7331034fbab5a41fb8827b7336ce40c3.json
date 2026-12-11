@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.nerima.tokyo.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-10T06:48:04.5887288+00:00",
+  "updatedUtc": "2026-12-11T00:00:47.5364586+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,10 +11,17 @@
       "firstUrl": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r807/20260729.html",
       "currentUrl": "https://www.city.nerima.tokyo.jp/kusei/koho/hodo/r8/r807/20260729.html",
       "firstSeenAt": "2026-09-17T04:48:45.4246471+00:00"
+    },
+    {
+      "key": "d057d83e2b6e90df2ba1d8f3eb795019",
+      "title": "【区の計画（素案）】こどもたちの意見を募集しています",
+      "firstUrl": "https://www.city.nerima.tokyo.jp/nerimakids/joho/boshu/child_pubcom/index.html",
+      "currentUrl": "https://www.city.nerima.tokyo.jp/nerimakids/joho/boshu/child_pubcom/index.html",
+      "firstSeenAt": "2026-12-11T00:00:47.5386168+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-10T06:00:01Z"
+    "lastModifiedUtc": "2026-12-10T23:00:01Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.mitoyo.lg.jp/gyosei/public/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-10T06:47:55.7195524+00:00",
+  "updatedUtc": "2026-12-11T00:00:39.6939597+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00226ac481af-111ee\u0022",
-    "lastModifiedUtc": "2026-10-06T05:05:51Z"
+    "eTag": "\u00226b1a656e-112c6\u0022",
+    "lastModifiedUtc": "2026-12-10T08:40:14Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

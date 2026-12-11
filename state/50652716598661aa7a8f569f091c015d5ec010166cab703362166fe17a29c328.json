@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-10T06:47:44.4675544+00:00",
+  "updatedUtc": "2026-12-11T00:00:27.4919463+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -42,8 +42,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00226faa-6623810e56e16\u0022",
-    "lastModifiedUtc": "2026-12-09T19:00:01Z"
+    "eTag": "\u00226faa-6624c2ec3e75e\u0022",
+    "lastModifiedUtc": "2026-12-10T19:00:01Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

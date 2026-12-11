@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.nerima.tokyo.jp/kusei/pubcom/oshirase/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-10T06:47:47.533628+00:00",
+  "updatedUtc": "2026-12-11T00:00:31.8960034+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,10 +11,24 @@
       "firstUrl": "https://www.city.nerima.tokyo.jp/nerimakids/joho/boshu/child_pubcom/index.html",
       "currentUrl": "https://www.city.nerima.tokyo.jp/nerimakids/joho/boshu/child_pubcom/index.html",
       "firstSeenAt": "2026-09-17T04:48:19.7549499+00:00"
+    },
+    {
+      "key": "164831cb179f588451a7e531c3199e17",
+      "title": "第3期練馬区子ども・子育て支援事業計画（一部改定）（素案）にご意見をお寄せください",
+      "firstUrl": "https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/shinshien/keikaku/3minaosi_soan.html",
+      "currentUrl": "https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/shinshien/keikaku/3minaosi_soan.html",
+      "firstSeenAt": "2026-12-11T00:00:31.8989243+00:00"
+    },
+    {
+      "key": "4422e37c2df133b34b187f7218e1ecf1",
+      "title": "ねりまRE:PARKプロジェクト～公園を変える、使う、育てる～（素案）にご意見をお寄せください",
+      "firstUrl": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/genkyozu/re_park_project.html",
+      "currentUrl": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/genkyozu/re_park_project.html",
+      "firstSeenAt": "2026-12-11T00:00:31.8992462+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-10T06:00:20Z"
+    "lastModifiedUtc": "2026-12-10T23:00:20Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

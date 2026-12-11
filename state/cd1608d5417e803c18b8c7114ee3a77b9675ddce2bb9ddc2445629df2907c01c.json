@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.sumida.lg.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-10T06:48:03.7593133+00:00",
+  "updatedUtc": "2026-12-11T00:00:46.8375426+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-10T06:00:03Z"
+    "lastModifiedUtc": "2026-12-10T23:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
