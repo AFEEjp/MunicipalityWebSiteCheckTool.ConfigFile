@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagoshima.jp/ab02/kohokocho/public/boshu.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-11T14:59:52.8983633+00:00",
+  "updatedUtc": "2026-12-14T05:00:12.1133761+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00224773-6620c7bcd9b7c\u0022",
-    "lastModifiedUtc": "2026-12-07T15:00:16Z"
+    "eTag": "\u00224898-6628be2d1cf0e\u0022",
+    "lastModifiedUtc": "2026-12-13T23:00:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

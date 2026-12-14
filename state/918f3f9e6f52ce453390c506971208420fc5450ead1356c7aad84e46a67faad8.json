@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.sagamihara.kanagawa.jp/shisei/1026875/shisei_sanka/pubcome/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-11T14:59:45.7444407+00:00",
+  "updatedUtc": "2026-12-14T05:00:04.5407022+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022f113-662490b548e39\u0022",
-    "lastModifiedUtc": "2026-12-10T15:15:22Z"
+    "eTag": "\u0022f113-6628564f11529\u0022",
+    "lastModifiedUtc": "2026-12-13T15:15:23Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

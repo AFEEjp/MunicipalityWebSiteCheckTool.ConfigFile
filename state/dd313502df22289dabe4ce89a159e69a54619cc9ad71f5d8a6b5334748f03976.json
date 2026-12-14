@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kanagawa.jp/pub/list-2.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-11T14:59:44.7376664+00:00",
+  "updatedUtc": "2026-12-14T05:00:02.0055987+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,10 +11,17 @@
       "firstUrl": "https://www.pref.kanagawa.jp/docs/m8u/pub/c7316078.html",
       "currentUrl": "https://www.pref.kanagawa.jp/docs/m8u/pub/c7316078.html",
       "firstSeenAt": "2026-10-15T04:29:15.8261226+00:00"
+    },
+    {
+      "key": "bfb7634f36d4f80d111c93d9234b0ac8",
+      "title": "「神奈川県ギャンブル等依存症対策推進計画」改定素案に関する意見募集について",
+      "firstUrl": "https://www.pref.kanagawa.jp/docs/nf5/pub/c4123276.html",
+      "currentUrl": "https://www.pref.kanagawa.jp/docs/nf5/pub/c4123276.html",
+      "firstSeenAt": "2026-12-14T05:00:02.0082536+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-09T15:24:47Z"
+    "lastModifiedUtc": "2026-12-13T15:15:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

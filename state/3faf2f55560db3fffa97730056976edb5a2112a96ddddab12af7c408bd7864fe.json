@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shizuoka.lg.jp/s3247/s007189.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-11T14:59:50.8750988+00:00",
+  "updatedUtc": "2026-12-14T05:00:08.8296914+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -25,11 +25,18 @@
       "firstUrl": "https://www.city.shizuoka.lg.jp/s9635/s013791.html",
       "currentUrl": "https://www.city.shizuoka.lg.jp/s9635/s013791.html",
       "firstSeenAt": "2026-11-30T21:19:08.1841557+00:00"
+    },
+    {
+      "key": "ca0a56944a71854554a8d791a9298a9e",
+      "title": "（仮称）静岡市こども計画（次期「静岡市子ども・子育て・若者プラン」）の策定【こども未来課】",
+      "firstUrl": "https://www.city.shizuoka.lg.jp/s5783/s013096.html",
+      "currentUrl": "https://www.city.shizuoka.lg.jp/s5783/s013096.html",
+      "firstSeenAt": "2026-12-14T05:00:08.8324095+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00226dbc-6624f5e4ecca9\u0022",
-    "lastModifiedUtc": "2026-12-10T22:48:04Z"
+    "eTag": "\u002270a3-6628bb61e2988\u0022",
+    "lastModifiedUtc": "2026-12-13T22:47:35Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

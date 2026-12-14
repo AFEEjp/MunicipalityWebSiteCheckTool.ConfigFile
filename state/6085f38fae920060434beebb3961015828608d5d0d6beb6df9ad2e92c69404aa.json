@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.koto.lg.jp/kuse/kocho/paburikku/r08/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-11T14:59:38.8236668+00:00",
+  "updatedUtc": "2026-12-14T04:59:56.2380936+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00222f01-66249412d6b0a\u0022",
-    "lastModifiedUtc": "2026-12-10T15:30:25Z"
+    "eTag": "\u00222fcb-662859992b184\u0022",
+    "lastModifiedUtc": "2026-12-13T15:30:06Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
