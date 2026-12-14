@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukuoka.lg.jp/life/8/72/259/",
   "feedType": "html",
-  "updatedUtc": "2026-12-14T05:00:06.1268521+00:00",
+  "updatedUtc": "2026-12-14T22:28:14.601698+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002214b89-66290bd940a9d\u0022",
-    "lastModifiedUtc": "2026-12-14T04:47:35Z"
+    "eTag": "\u002214aac-6629f672ebf95\u0022",
+    "lastModifiedUtc": "2026-12-14T22:17:10Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

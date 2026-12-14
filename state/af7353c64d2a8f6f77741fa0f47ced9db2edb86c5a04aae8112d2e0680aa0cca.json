@@ -2,11 +2,19 @@
   "version": 1,
   "feedUrl": "https://www.city.matsudo.chiba.jp/shiminnokoe/pabu_come/anken/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-14T04:59:41.7538696+00:00",
+  "updatedUtc": "2026-12-14T22:27:47.8542793+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "c094b1992f5c97bae9fbf6c9e3d79c3e",
+      "title": "松戸市文化複合施設基本構想（案）",
+      "firstUrl": "https://www.city.matsudo.chiba.jp/shiminnokoe/pabu_come/anken/bunkafukugoupabkome.html",
+      "currentUrl": "https://www.city.matsudo.chiba.jp/shiminnokoe/pabu_come/anken/bunkafukugoupabkome.html",
+      "firstSeenAt": "2026-12-14T22:27:47.8584499+00:00"
+    }
+  ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-14T04:00:22Z"
+    "lastModifiedUtc": "2026-12-14T21:30:36Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

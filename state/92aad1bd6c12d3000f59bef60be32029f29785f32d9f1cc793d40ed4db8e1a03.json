@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.yamaga.kumamoto.jp/new_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-14T05:00:22.7823014+00:00",
+  "updatedUtc": "2026-12-14T22:28:30.1936276+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022e7c1f741838bdd1:0\u0022",
-    "lastModifiedUtc": "2026-12-14T04:26:15Z"
+    "eTag": "\u0022fc2f7944dc8bdd1:0\u0022",
+    "lastModifiedUtc": "2026-12-14T15:03:24Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

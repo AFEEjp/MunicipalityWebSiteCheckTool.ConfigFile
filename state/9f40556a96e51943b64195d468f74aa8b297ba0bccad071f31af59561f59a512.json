@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.meguro.tokyo.jp/kusei/kouchou/publiccomment/boshu/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-14T04:59:57.3119467+00:00",
+  "updatedUtc": "2026-12-14T22:28:06.6370714+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00224b65-6628536acfa67\u0022",
-    "lastModifiedUtc": "2026-12-13T15:02:27Z"
+    "eTag": "\u00224b65-6629954a652e4\u0022",
+    "lastModifiedUtc": "2026-12-14T15:02:29Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

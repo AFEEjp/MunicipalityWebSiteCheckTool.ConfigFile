@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.toshima.lg.jp/000/kuse/iken/publiccomment/bosyu/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-14T04:59:58.2633492+00:00",
+  "updatedUtc": "2026-12-14T22:28:08.3915118+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002240ba-6617fb31fcc21\u0022",
-    "lastModifiedUtc": "2026-11-30T15:02:34Z"
+    "eTag": "\u00224241-6629952dc6890\u0022",
+    "lastModifiedUtc": "2026-12-14T15:01:59Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

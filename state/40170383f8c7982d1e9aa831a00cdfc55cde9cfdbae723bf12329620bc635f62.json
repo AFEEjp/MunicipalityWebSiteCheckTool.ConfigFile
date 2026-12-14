@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.miyagi.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-14T05:00:14.3730091+00:00",
+  "updatedUtc": "2026-12-14T22:28:22.5455714+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,11 +18,18 @@
       "firstUrl": "https://www.pref.miyagi.jp/site/kengikai/public_comment_20260918.html",
       "currentUrl": "https://www.pref.miyagi.jp/site/kengikai/public_comment_20260918.html",
       "firstSeenAt": "2026-09-18T04:41:39.5669545+00:00"
+    },
+    {
+      "key": "a4168c72d1248241df52b4f83f0b548e",
+      "title": "「宮城県ギャンブル等依存症対策推進計画（第２期）」中間案に対する御意見の募集（パブリックコメント）について",
+      "firstUrl": "https://www.pref.miyagi.jp/soshiki/seihosui/gambling-plan2_ikenbosyu.html",
+      "currentUrl": "https://www.pref.miyagi.jp/soshiki/seihosui/gambling-plan2_ikenbosyu.html",
+      "firstSeenAt": "2026-12-14T22:28:22.5469957+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00221f4e-66290b494fff9\u0022",
-    "lastModifiedUtc": "2026-12-14T04:45:04Z"
+    "eTag": "\u00221f48-66299b7c47cd3\u0022",
+    "lastModifiedUtc": "2026-12-14T15:30:12Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

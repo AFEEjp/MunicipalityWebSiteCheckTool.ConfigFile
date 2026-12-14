@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukui.lg.jp/news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-14T05:00:21.7997101+00:00",
+  "updatedUtc": "2026-12-14T22:28:31.1098529+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002213cd-662904b5b7229\u0022",
-    "lastModifiedUtc": "2026-12-14T04:15:39Z"
+    "eTag": "\u0022c12-6629e614af230\u0022",
+    "lastModifiedUtc": "2026-12-14T21:03:56Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
