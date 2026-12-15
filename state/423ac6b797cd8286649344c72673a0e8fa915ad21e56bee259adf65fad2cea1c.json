@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.niigata.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-14T22:28:26.1491314+00:00",
+  "updatedUtc": "2026-12-15T16:44:19.1583629+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -32,11 +32,18 @@
       "firstUrl": "https://www.pref.niigata.lg.jp/sec/seisaku/danjyokeikakusoan.html",
       "currentUrl": "https://www.pref.niigata.lg.jp/sec/seisaku/danjyokeikakusoan.html",
       "firstSeenAt": "2026-12-09T16:26:39.6730831+00:00"
+    },
+    {
+      "key": "9278a26a30e3ae2ab15480924cac98fb",
+      "title": "新潟県教育情報ネットワークシステム構築・運用保守業務（仮称） に係る意見招請（提出期限1月15日）教育庁総務課",
+      "firstUrl": "https://www.pref.niigata.lg.jp/site/kyoiku/nein-rfc.html",
+      "currentUrl": "https://www.pref.niigata.lg.jp/site/kyoiku/nein-rfc.html",
+      "firstSeenAt": "2026-12-15T16:44:19.159448+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022b4f6-6629f68732c58-gzip\u0022",
-    "lastModifiedUtc": "2026-12-14T22:17:31Z"
+    "eTag": "\u0022b492-662aeb43a5ee9-gzip\u0022",
+    "lastModifiedUtc": "2026-12-15T16:32:27Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,9 +2,24 @@
   "version": 1,
   "feedUrl": "https://www.city.sakai.lg.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-14T22:28:24.143269+00:00",
+  "updatedUtc": "2026-12-15T16:44:16.7714634+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "1da1a53180fbe63440b97caa1c235f55",
+      "title": "第4期堺市人権施策推進計画（基本的な方向性）（案）に対するご意見を募集します",
+      "firstUrl": "https://www.city.sakai.lg.jp/shisei/jinken/jinken/shisaku/ikenboshu.html",
+      "currentUrl": "https://www.city.sakai.lg.jp/shisei/jinken/jinken/shisaku/ikenboshu.html",
+      "firstSeenAt": "2026-12-15T16:44:16.7731765+00:00"
+    },
+    {
+      "key": "17673a66fafe17a5cb62ac6427cc9907",
+      "title": "第6期堺男女共同参画プラン（案）に対するご意見を募集します",
+      "firstUrl": "https://www.city.sakai.lg.jp/shisei/jinken/danjokyodosankaku/jorei_keikaku/6plan-ikenboshu.html",
+      "currentUrl": "https://www.city.sakai.lg.jp/shisei/jinken/danjokyodosankaku/jorei_keikaku/6plan-ikenboshu.html",
+      "firstSeenAt": "2026-12-15T16:44:16.7732296+00:00"
+    }
+  ],
   "httpCache": {},
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

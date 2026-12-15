@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.shimane.lg.jp/admin/seisaku/koho/come/",
   "feedType": "html",
-  "updatedUtc": "2026-12-14T22:27:56.9339193+00:00",
+  "updatedUtc": "2026-12-15T16:43:58.5123529+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022327c3-66248d4c39475\u0022",
-    "lastModifiedUtc": "2026-12-10T15:00:07Z"
+    "eTag": "\u00223288e-662a4317e4e1e\u0022",
+    "lastModifiedUtc": "2026-12-15T04:00:04Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

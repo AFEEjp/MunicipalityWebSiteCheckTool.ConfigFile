@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.gifu.lg.jp/page/203.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-14T22:27:55.6809528+00:00",
+  "updatedUtc": "2026-12-15T16:43:56.650319+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -32,11 +32,18 @@
       "firstUrl": "https://www.pref.gifu.lg.jp/page/399264.html",
       "currentUrl": "https://www.pref.gifu.lg.jp/page/399264.html",
       "firstSeenAt": "2026-09-17T04:48:06.9134383+00:00"
+    },
+    {
+      "key": "a9a738518b9e30ed87ba76df78241ef8",
+      "title": "第3期岐阜県ギャンブル等依存症対策推進計画（案）",
+      "firstUrl": "https://www.pref.gifu.lg.jp/page/531034.html",
+      "currentUrl": "https://www.pref.gifu.lg.jp/page/531034.html",
+      "firstSeenAt": "2026-12-15T16:43:56.6538894+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00229a97-6629e705b4d26\u0022",
-    "lastModifiedUtc": "2026-12-14T21:08:09Z"
+    "eTag": "\u0022a6c1-662ad6cf48efd\u0022",
+    "lastModifiedUtc": "2026-12-15T15:00:57Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

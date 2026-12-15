@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.tokushima.lg.jp/public_comment/",
   "feedType": "html",
-  "updatedUtc": "2026-12-14T22:27:58.6958813+00:00",
+  "updatedUtc": "2026-12-15T16:43:59.4153802+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -25,6 +25,13 @@
       "firstUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308703/7318356/",
       "currentUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308703/7318356/",
       "firstSeenAt": "2026-12-01T10:47:02.9202567+00:00"
+    },
+    {
+      "key": "13d01832ea2a883b7b0a1a6d7405f9b1",
+      "title": "「徳島県男女共同参画基本計画（第6次）」素案について県民の皆さんのご意見を募集します。",
+      "firstUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318336/",
+      "currentUrl": "https://www.pref.tokushima.lg.jp/public_comment/7308704/7308705/7318336/",
+      "firstSeenAt": "2026-12-15T16:43:59.4164933+00:00"
     }
   ],
   "httpCache": {},

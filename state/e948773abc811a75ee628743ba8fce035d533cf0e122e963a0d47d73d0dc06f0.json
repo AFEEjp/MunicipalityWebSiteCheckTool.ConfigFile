@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.ebina.kanagawa.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-14T22:28:30.3629028+00:00",
+  "updatedUtc": "2026-12-15T16:44:22.266684+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002243ca-662997415c281\u0022",
-    "lastModifiedUtc": "2026-12-14T15:11:17Z"
+    "eTag": "\u002245a6-662ad920f7390\u0022",
+    "lastModifiedUtc": "2026-12-15T15:11:19Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

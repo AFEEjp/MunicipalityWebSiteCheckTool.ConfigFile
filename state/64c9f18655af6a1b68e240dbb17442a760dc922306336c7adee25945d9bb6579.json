@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.gifu.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-14T22:28:24.1305626+00:00",
+  "updatedUtc": "2026-12-15T16:44:17.3632172+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002211270-6629f67459a4c\u0022",
-    "lastModifiedUtc": "2026-12-14T22:17:12Z"
+    "eTag": "\u0022110ee-662aeb33937d7\u0022",
+    "lastModifiedUtc": "2026-12-15T16:32:10Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
