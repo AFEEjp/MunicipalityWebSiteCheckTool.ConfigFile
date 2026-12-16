@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.bunkyo.lg.jp/b003/p006165.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-16T08:00:18.0731074+00:00",
+  "updatedUtc": "2026-12-16T18:53:50.8878557+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -35,8 +35,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00225b5d-662852e9deec8\u0022",
-    "lastModifiedUtc": "2026-12-13T15:00:12Z"
+    "eTag": "\u00225c24-662c187dd72d2\u0022",
+    "lastModifiedUtc": "2026-12-16T15:00:07Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

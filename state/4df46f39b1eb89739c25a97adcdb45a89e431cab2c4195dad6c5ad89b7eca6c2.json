@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.gifu.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-16T08:00:35.4480313+00:00",
+  "updatedUtc": "2026-12-16T18:54:11.7681987+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022503e-662ba2d13494c\u0022",
-    "lastModifiedUtc": "2026-12-16T06:13:39Z"
+    "eTag": "\u00225164-662c1c913eb80\u0022",
+    "lastModifiedUtc": "2026-12-16T15:18:22Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

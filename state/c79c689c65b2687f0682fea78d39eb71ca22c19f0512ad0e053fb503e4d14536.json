@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.mie.lg.jp/app/rss/new_rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-16T08:00:31.2043282+00:00",
+  "updatedUtc": "2026-12-16T18:54:06.1215406+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,6 +11,13 @@
       "firstUrl": "https://www.pref.mie.lg.jp/TOPICS/m0011500594.htm",
       "currentUrl": "https://www.pref.mie.lg.jp/TOPICS/m0011500594.htm",
       "firstSeenAt": "2026-10-14T17:05:04.6380025+00:00"
+    },
+    {
+      "key": "cf83c6595245c905b261dfc4e5bdd0e8",
+      "title": "「第３次三重県男女共同参画基本計画 第二期実施計画 」中間案に対するご意見を募集します",
+      "firstUrl": "https://www.pref.mie.lg.jp/TOPICS/m0011500603.htm",
+      "currentUrl": "https://www.pref.mie.lg.jp/TOPICS/m0011500603.htm",
+      "firstSeenAt": "2026-12-16T18:54:06.1336061+00:00"
     }
   ],
   "httpCache": {},

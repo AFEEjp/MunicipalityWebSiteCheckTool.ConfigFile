@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://web.pref.hyogo.lg.jp/kk12/ac09_000000032.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-16T08:00:03.6280482+00:00",
+  "updatedUtc": "2026-12-16T18:53:33.2788139+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00228425-662994c34b447\u0022",
-    "lastModifiedUtc": "2026-12-14T15:00:08Z"
+    "eTag": "\u00228875-662c187f3d486\u0022",
+    "lastModifiedUtc": "2026-12-16T15:00:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

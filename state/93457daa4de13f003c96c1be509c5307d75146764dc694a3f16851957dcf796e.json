@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.mie.lg.jp/KOUKAI/33773024450.htm",
   "feedType": "html",
-  "updatedUtc": "2026-12-16T08:00:02.8619439+00:00",
+  "updatedUtc": "2026-12-16T18:53:32.3891495+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "cf83c6595245c905b261dfc4e5bdd0e8",
+      "title": "「第３次三重県男女共同参画基本計画 第二期実施計画 」中間案",
+      "firstUrl": "https://www.pref.mie.lg.jp/TOPICS/m0011500603.htm",
+      "currentUrl": "https://www.pref.mie.lg.jp/TOPICS/m0011500603.htm",
+      "firstSeenAt": "2026-12-16T18:53:32.3944518+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u00220e9fd708f89dd1:0\u0022",
-    "lastModifiedUtc": "2026-12-11T16:48:26Z"
+    "eTag": "\u00220861e0718ddd1:0\u0022",
+    "lastModifiedUtc": "2026-12-16T15:26:52Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

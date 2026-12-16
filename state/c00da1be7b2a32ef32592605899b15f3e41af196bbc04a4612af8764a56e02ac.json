@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.toyama.jp/1021/kensei/kenseisanka/kenseisanka/publiccomment/kj00015208-001-01.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-16T08:00:12.0570207+00:00",
+  "updatedUtc": "2026-12-16T18:53:43.3905692+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00225365-6624943d5e3de\u0022",
-    "lastModifiedUtc": "2026-12-10T15:31:10Z"
+    "eTag": "\u00225620-662c1f3dcc912\u0022",
+    "lastModifiedUtc": "2026-12-16T15:30:19Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

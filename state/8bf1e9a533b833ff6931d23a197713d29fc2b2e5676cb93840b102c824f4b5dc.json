@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.sagamihara.kanagawa.jp/rss.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-16T08:00:39.9599739+00:00",
+  "updatedUtc": "2026-12-16T18:54:17.6982038+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022110cf-662adac66394f\u0022",
-    "lastModifiedUtc": "2026-12-15T15:18:41Z"
+    "eTag": "\u0022110a2-662c1cd0d7b41\u0022",
+    "lastModifiedUtc": "2026-12-16T15:19:28Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

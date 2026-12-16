@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.gifu.lg.jp/info/publiccomment/1008468/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-16T08:00:13.4673273+00:00",
+  "updatedUtc": "2026-12-16T18:53:44.8032178+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,11 +11,18 @@
       "firstUrl": "https://www.city.gifu.lg.jp/info/publiccomment/1008468/1041559.html",
       "currentUrl": "https://www.city.gifu.lg.jp/info/publiccomment/1008468/1041559.html",
       "firstSeenAt": "2026-11-02T02:24:57.6479962+00:00"
+    },
+    {
+      "key": "671acc589af4f4809d669eb150b442bf",
+      "title": "岐阜市文化芸術推進基本計画（中間見直し案）の意見募集",
+      "firstUrl": "https://www.city.gifu.lg.jp/info/publiccomment/1008468/1042793.html",
+      "currentUrl": "https://www.city.gifu.lg.jp/info/publiccomment/1008468/1042793.html",
+      "firstSeenAt": "2026-12-16T18:53:44.805178+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022102e2-662ba2514b4c5\u0022",
-    "lastModifiedUtc": "2026-12-16T06:11:25Z"
+    "eTag": "\u0022103ef-662c1c14504c0\u0022",
+    "lastModifiedUtc": "2026-12-16T15:16:11Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
