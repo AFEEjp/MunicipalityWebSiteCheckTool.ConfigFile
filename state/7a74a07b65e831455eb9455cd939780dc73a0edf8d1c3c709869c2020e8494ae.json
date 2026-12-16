@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.tokushima.lg.jp/file/rss/index.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-15T16:44:18.7535244+00:00",
+  "updatedUtc": "2026-12-16T08:00:35.8893146+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -37,7 +37,7 @@
   "httpCache": {
     "lastModifiedUtc": "2026-12-15T16:30:06Z"
   },
-  "consecutiveFailures": 0,
+  "consecutiveFailures": 1,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,

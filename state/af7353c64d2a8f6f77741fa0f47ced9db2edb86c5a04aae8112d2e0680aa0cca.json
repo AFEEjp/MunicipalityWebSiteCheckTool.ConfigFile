@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.matsudo.chiba.jp/shiminnokoe/pabu_come/anken/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-15T16:43:50.4469994+00:00",
+  "updatedUtc": "2026-12-16T08:00:05.3867204+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-15T16:03:53Z"
+    "lastModifiedUtc": "2026-12-16T07:09:16Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

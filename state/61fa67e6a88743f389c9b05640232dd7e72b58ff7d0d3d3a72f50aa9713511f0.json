@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.yamagata.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-15T16:44:17.2817004+00:00",
+  "updatedUtc": "2026-12-16T08:00:34.6328655+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022969e-662a6142eb7dc\u0022",
-    "lastModifiedUtc": "2026-12-15T06:15:02Z"
+    "eTag": "\u00229766-662bba9876b2e\u0022",
+    "lastModifiedUtc": "2026-12-16T08:00:02Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.hokkaido.lg.jp/news/rss.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-15T16:44:13.8814365+00:00",
+  "updatedUtc": "2026-12-16T08:00:31.8040581+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00226b2169cd-3c72\u0022",
-    "lastModifiedUtc": "2026-12-15T16:24:45Z"
+    "eTag": "\u00226b22415d-3c47\u0022",
+    "lastModifiedUtc": "2026-12-16T07:44:29Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

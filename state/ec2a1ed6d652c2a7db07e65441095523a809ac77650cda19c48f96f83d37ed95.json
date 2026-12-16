@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.gifu.lg.jp/info/publiccomment/1008468/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-15T16:43:57.6141984+00:00",
+  "updatedUtc": "2026-12-16T08:00:13.4673273+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022102e2-662adac3dde81\u0022",
-    "lastModifiedUtc": "2026-12-15T15:18:38Z"
+    "eTag": "\u0022102e2-662ba2514b4c5\u0022",
+    "lastModifiedUtc": "2026-12-16T06:11:25Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

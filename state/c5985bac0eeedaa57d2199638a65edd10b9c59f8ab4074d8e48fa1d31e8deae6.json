@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.oita.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-15T16:44:15.3274773+00:00",
+  "updatedUtc": "2026-12-16T08:00:33.0768299+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022122eb-662ae5be11414\u0022",
-    "lastModifiedUtc": "2026-12-15T16:07:45Z"
+    "eTag": "\u002212262-662bb259eeda8\u0022",
+    "lastModifiedUtc": "2026-12-16T07:23:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
