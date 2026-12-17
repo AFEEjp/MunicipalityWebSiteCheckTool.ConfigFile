@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.hokkaido.lg.jp/category/d001/c002/s003/",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T07:10:30.6776174+00:00",
+  "updatedUtc": "2026-12-17T14:18:29.5651144+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -63,8 +63,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00226b23889b-718b\u0022",
-    "lastModifiedUtc": "2026-12-17T07:00:43Z"
+    "eTag": "\u00226b23eb06-718b\u0022",
+    "lastModifiedUtc": "2026-12-17T14:00:38Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.arakawa.tokyo.jp/news/ippan_all.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T07:11:13.6609534+00:00",
+  "updatedUtc": "2026-12-17T14:19:25.8701981+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00229b7b-662cebb2f61f2\u0022",
-    "lastModifiedUtc": "2026-12-17T06:45:03Z"
+    "eTag": "\u00229bd1-662d0648c3cbf\u0022",
+    "lastModifiedUtc": "2026-12-17T08:43:59Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

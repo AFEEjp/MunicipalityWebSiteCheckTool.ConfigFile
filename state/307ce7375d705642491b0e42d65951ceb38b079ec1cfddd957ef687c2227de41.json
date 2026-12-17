@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.hamamatsu.shizuoka.jp/oshirase/",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T07:11:00.6232997+00:00",
+  "updatedUtc": "2026-12-17T14:19:02.8354952+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00224c65-662cb9e0ba9ab\u0022",
-    "lastModifiedUtc": "2026-12-17T03:02:09Z"
+    "eTag": "\u00224c65-662d0a1f093cd\u0022",
+    "lastModifiedUtc": "2026-12-17T09:01:09Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
