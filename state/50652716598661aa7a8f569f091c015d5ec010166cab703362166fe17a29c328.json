@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T19:43:11.7390366+00:00",
+  "updatedUtc": "2026-12-17T23:34:56.6954434+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -39,11 +39,18 @@
       "firstUrl": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2021/20211120.html",
       "currentUrl": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2021/20211120.html",
       "firstSeenAt": "2026-09-17T04:48:13.1626721+00:00"
+    },
+    {
+      "key": "a6a7154165c1ca2386e59ac089280d42",
+      "title": "第7次ジェンダー平等推進行動計画（素案）に対する意見募集",
+      "firstUrl": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2026/20261221-1.html",
+      "currentUrl": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2026/20261221-1.html",
+      "firstSeenAt": "2026-12-17T23:34:56.6982026+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00226faa-662d8ffa5d7fa\u0022",
-    "lastModifiedUtc": "2026-12-17T19:00:01Z"
+    "eTag": "\u00227120-662daadbc2352\u0022",
+    "lastModifiedUtc": "2026-12-17T21:00:17Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
