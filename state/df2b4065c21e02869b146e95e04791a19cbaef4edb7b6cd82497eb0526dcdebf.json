@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.edogawa.tokyo.jp/news/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T14:19:24.3678298+00:00",
+  "updatedUtc": "2026-12-17T19:43:32.9931779+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00226481-662cfc9e72c68\u0022",
-    "lastModifiedUtc": "2026-12-17T08:00:45Z"
+    "eTag": "\u00226198-662d82922848c\u0022",
+    "lastModifiedUtc": "2026-12-17T18:00:02Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

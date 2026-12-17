@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.ageo.lg.jp/page/4-shiminkomento.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T14:18:31.5254496+00:00",
+  "updatedUtc": "2026-12-17T19:43:01.8465851+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002243d9-662c417b199cb\u0022",
-    "lastModifiedUtc": "2026-12-16T18:03:30Z"
+    "eTag": "\u002243d9-662d8357897b2\u0022",
+    "lastModifiedUtc": "2026-12-17T18:03:29Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
