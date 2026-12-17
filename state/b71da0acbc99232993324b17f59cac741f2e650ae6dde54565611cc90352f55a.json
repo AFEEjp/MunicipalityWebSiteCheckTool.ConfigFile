@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.shiga.lg.jp/menu/32767.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T00:55:23.8271878+00:00",
+  "updatedUtc": "2026-12-17T07:10:52.53034+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,7 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022e7a0-662b926c61ed8\u0022",
-    "lastModifiedUtc": "2026-12-16T05:00:19Z"
+    "lastModifiedUtc": "2026-12-17T07:00:12Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

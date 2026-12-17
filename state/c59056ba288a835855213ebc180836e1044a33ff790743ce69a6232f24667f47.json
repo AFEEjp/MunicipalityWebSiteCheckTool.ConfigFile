@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.miyazaki.lg.jp/shinchaku/shincyaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T00:55:34.0478136+00:00",
+  "updatedUtc": "2026-12-17T07:11:13.7494865+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00221f3d-662c9ae0694ff\u0022",
-    "lastModifiedUtc": "2026-12-17T00:43:27Z"
+    "eTag": "\u00221f14-662cf0787809c\u0022",
+    "lastModifiedUtc": "2026-12-17T07:06:24Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

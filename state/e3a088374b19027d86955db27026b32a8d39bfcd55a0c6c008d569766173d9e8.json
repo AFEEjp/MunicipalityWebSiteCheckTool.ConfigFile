@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T00:55:15.8697181+00:00",
+  "updatedUtc": "2026-12-17T07:10:42.7804582+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -67,11 +67,17 @@
       "firstUrl": "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/1027506/1021791.html",
       "currentUrl": "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/1027506/1021791.html",
       "firstSeenAt": "2026-09-17T04:48:09.6056823+00:00"
+    },
+    {
+      "key": "8bdc73ad02a342ef0e7a2362c2ee221b",
+      "title": "「広島市における文化ホールの在り方（素案）」に対する市民意見募集",
+      "firstUrl": "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/1027504/1054986.html",
+      "currentUrl": "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/1027504/1054986.html",
+      "firstSeenAt": "2026-12-17T07:10:42.7854306+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022fc6c-662c1cf73a086\u0022",
-    "lastModifiedUtc": "2026-12-16T15:20:08Z"
+    "lastModifiedUtc": "2026-12-17T07:00:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

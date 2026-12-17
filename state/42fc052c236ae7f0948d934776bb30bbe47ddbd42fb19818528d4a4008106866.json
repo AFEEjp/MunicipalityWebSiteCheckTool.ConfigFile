@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.okayama.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T00:55:36.4102895+00:00",
+  "updatedUtc": "2026-12-17T07:11:08.419418+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "e40cc7a806cad15c2885e28283d9fdbb",
+      "title": "第５次岡山県人権教育推進プラン（案）へのご意見を募集します",
+      "firstUrl": "https://www.pref.okayama.lg.jp/page/1066543.html",
+      "currentUrl": "https://www.pref.okayama.lg.jp/page/1066543.html",
+      "firstSeenAt": "2026-12-17T07:11:08.421472+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u002211610-662c9be66dae0\u0022",
-    "lastModifiedUtc": "2026-12-17T00:48:02Z"
+    "eTag": "\u002211741-662cefe34ec71\u0022",
+    "lastModifiedUtc": "2026-12-17T07:03:47Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

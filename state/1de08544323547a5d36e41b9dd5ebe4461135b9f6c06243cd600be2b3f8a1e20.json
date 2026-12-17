@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.koganei.lg.jp/shisei/S01/S03/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T00:55:19.9545573+00:00",
+  "updatedUtc": "2026-12-17T07:10:46.2282583+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-17T00:19:35Z"
+    "lastModifiedUtc": "2026-12-17T06:55:01Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

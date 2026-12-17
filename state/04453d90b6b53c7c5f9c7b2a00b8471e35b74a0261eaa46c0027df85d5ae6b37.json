@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.sendai.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T00:55:33.4053975+00:00",
+  "updatedUtc": "2026-12-17T07:11:05.6293479+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-16T09:00:08Z"
+    "lastModifiedUtc": "2026-12-17T06:18:50Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

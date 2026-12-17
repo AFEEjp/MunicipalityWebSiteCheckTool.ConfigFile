@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.machida.tokyo.jp/shigo/kocyo/publiccomment/PublicComment_all.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T00:55:22.7185885+00:00",
+  "updatedUtc": "2026-12-17T07:10:49.7964044+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-16T03:03:03Z"
+    "lastModifiedUtc": "2026-12-17T03:03:17Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

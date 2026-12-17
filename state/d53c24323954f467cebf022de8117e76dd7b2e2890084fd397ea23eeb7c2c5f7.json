@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.ishikawa.lg.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T00:55:39.6012856+00:00",
+  "updatedUtc": "2026-12-17T07:11:14.3121339+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00221c40-6625642e77c61\u0022",
-    "lastModifiedUtc": "2026-12-11T07:01:29Z"
+    "eTag": "\u00221c40-662ce1bc14520\u0022",
+    "lastModifiedUtc": "2026-12-17T06:00:28Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

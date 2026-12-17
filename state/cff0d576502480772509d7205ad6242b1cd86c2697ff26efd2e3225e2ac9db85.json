@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.kumamoto.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T00:55:39.4626063+00:00",
+  "updatedUtc": "2026-12-17T07:11:14.2543888+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022113f5-662c9b983c87b\u0022",
-    "lastModifiedUtc": "2026-12-17T00:46:40Z"
+    "eTag": "\u0022113f5-662cef7948345\u0022",
+    "lastModifiedUtc": "2026-12-17T07:01:56Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
