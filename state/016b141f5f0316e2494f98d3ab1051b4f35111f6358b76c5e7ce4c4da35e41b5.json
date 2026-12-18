@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.adachi.tokyo.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T23:35:18.0520664+00:00",
+  "updatedUtc": "2026-12-18T05:08:57.4497938+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002212a00-662d5a609ea13\u0022",
-    "lastModifiedUtc": "2026-12-17T15:00:13Z"
+    "eTag": "\u002212b19-662e1621c338d\u0022",
+    "lastModifiedUtc": "2026-12-18T05:00:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

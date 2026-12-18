@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T23:35:10.8634559+00:00",
+  "updatedUtc": "2026-12-18T05:08:47.5034089+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -88,11 +88,18 @@
       "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000250\u0026Mode=0",
       "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000250\u0026Mode=0",
       "firstSeenAt": "2026-12-11T14:59:53.6007326+00:00"
+    },
+    {
+      "key": "8a6ea6a9a05e3e36b84907cc992248e7",
+      "title": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準等の一部を改正する内閣府令案に関する御意見の募集について",
+      "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000251\u0026Mode=0",
+      "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000251\u0026Mode=0",
+      "firstSeenAt": "2026-12-18T05:08:47.504256+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002271f15f3ba487abcedefa09446c347676-1-gzip\u0022",
-    "lastModifiedUtc": "2026-12-17T00:01:14Z"
+    "eTag": "\u00226f4b2247f57aa3548fb4af43bba7c9e6-1-gzip\u0022",
+    "lastModifiedUtc": "2026-12-18T00:01:11Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

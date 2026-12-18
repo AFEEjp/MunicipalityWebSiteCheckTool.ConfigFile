@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukuoka.lg.jp/life/8/72/259/",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T23:35:05.9315966+00:00",
+  "updatedUtc": "2026-12-18T05:08:41.0030864+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -25,11 +25,18 @@
       "firstUrl": "https://www.pref.fukuoka.lg.jp/contents/jifukusaisokuikennkekkar7.html",
       "currentUrl": "https://www.pref.fukuoka.lg.jp/contents/jifukusaisokuikennkekkar7.html",
       "firstSeenAt": "2026-09-17T04:48:28.4117588+00:00"
+    },
+    {
+      "key": "ac407e4ac69beddb853c39befb39809c",
+      "title": "「福岡県人権教育・啓発基本指針（第２次改定）」（素案）に対する意見募集",
+      "firstUrl": "https://www.pref.fukuoka.lg.jp/contents/jinkenkihonshishindai2jikaitei.html",
+      "currentUrl": "https://www.pref.fukuoka.lg.jp/contents/jinkenkihonshishindai2jikaitei.html",
+      "firstSeenAt": "2026-12-18T05:08:41.0114304+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002214fd3-662dccf08a7fb\u0022",
-    "lastModifiedUtc": "2026-12-17T23:32:46Z"
+    "eTag": "\u0022150e1-662e16a8ea16d\u0022",
+    "lastModifiedUtc": "2026-12-18T05:02:35Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

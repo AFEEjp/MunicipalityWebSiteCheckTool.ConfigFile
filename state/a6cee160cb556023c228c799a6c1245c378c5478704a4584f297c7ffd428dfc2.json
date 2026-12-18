@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukushima.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-17T23:35:19.452268+00:00",
+  "updatedUtc": "2026-12-18T05:08:59.4581867+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "26ad705738e03515af4123455693c10a",
+      "title": "ふくしまのこどもの意見を社会に届ける事業委託業務について",
+      "firstUrl": "https://www.pref.fukushima.lg.jp/sec/21055a/fukushima-kodomonoiken2026.html",
+      "currentUrl": "https://www.pref.fukushima.lg.jp/sec/21055a/fukushima-kodomonoiken2026.html",
+      "firstSeenAt": "2026-12-18T05:08:59.4602236+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u0022121fa-662dc6c9c60ad\u0022",
-    "lastModifiedUtc": "2026-12-17T23:05:14Z"
+    "eTag": "\u00221221b-662e175c8876a\u0022",
+    "lastModifiedUtc": "2026-12-18T05:05:43Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.hiroshima.lg.jp/shisei/kouchou/1021836/1027503/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-17T23:34:54.6107305+00:00",
+  "updatedUtc": "2026-12-18T05:08:25.8553829+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -77,8 +77,7 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ff9b-662d5ee83cf93\u0022",
-    "lastModifiedUtc": "2026-12-17T15:20:29Z"
+    "lastModifiedUtc": "2026-12-18T03:21:35Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
