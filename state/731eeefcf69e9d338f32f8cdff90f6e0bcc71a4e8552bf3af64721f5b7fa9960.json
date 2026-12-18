@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.kawaguchi.lg.jp/soshiki/01010/020/1/2572.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-18T05:08:18.7851806+00:00",
+  "updatedUtc": "2026-12-18T11:13:23.0072297+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00226b248fc0-d97a\u0022",
-    "lastModifiedUtc": "2026-12-18T01:43:28Z"
+    "eTag": "\u00226b24e92d-d97a\u0022",
+    "lastModifiedUtc": "2026-12-18T08:05:01Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

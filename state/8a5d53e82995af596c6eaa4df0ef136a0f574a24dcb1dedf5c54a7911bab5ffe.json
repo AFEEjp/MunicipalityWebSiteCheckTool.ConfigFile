@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.nerima.tokyo.jp/kusei/pubcom/oshirase/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-18T05:08:34.3671379+00:00",
+  "updatedUtc": "2026-12-18T11:13:33.8562484+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,14 +21,14 @@
     },
     {
       "key": "4422e37c2df133b34b187f7218e1ecf1",
-      "title": "ねりまRE:PARKプロジェクト～公園を変える、使う、育てる～（素案）にご意見をお寄せください",
+      "title": "ねりまRE:PARKプロジェクト～公園を変える、使う、育てる～（素案）へご意見をお寄せください",
       "firstUrl": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/genkyozu/re_park_project.html",
       "currentUrl": "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/fukei/nerima_park/genkyozu/re_park_project.html",
       "firstSeenAt": "2026-12-11T00:00:31.8992462+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-18T05:07:23Z"
+    "lastModifiedUtc": "2026-12-18T11:00:29Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

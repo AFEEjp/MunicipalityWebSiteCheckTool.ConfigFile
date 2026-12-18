@@ -2,16 +2,14 @@
   "version": 1,
   "feedUrl": "https://www.city.mitoyo.lg.jp/cgi-bin/feed.php?type=rss_2.0",
   "feedType": "rss",
-  "updatedUtc": "2026-12-18T05:09:13.2247495+00:00",
+  "updatedUtc": "2026-12-18T11:13:50.522731+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {},
-  "consecutiveFailures": 4,
-  "circuitOpenUntil": "2026-12-18T05:39:13.2247455+00:00",
+  "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
-  "consecutiveFailureLastNotifiedCount": 3,
-  "consecutiveFailureLastNotifiedUtc": "2026-12-17T23:35:33.0823618+00:00",
+  "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
     "consecutiveCount": 0
   }
