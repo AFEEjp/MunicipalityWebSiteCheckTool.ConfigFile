@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.aichi.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-20T17:14:55.1435885+00:00",
+  "updatedUtc": "2026-12-20T21:30:39.8466208+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00221437f-6631396bfe253\u0022",
-    "lastModifiedUtc": "2026-12-20T16:54:04Z"
+    "eTag": "\u00221437f-66317283a1d13\u0022",
+    "lastModifiedUtc": "2026-12-20T21:09:30Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
