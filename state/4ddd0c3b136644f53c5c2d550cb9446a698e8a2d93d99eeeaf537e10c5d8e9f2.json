@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.okinawa.jp/kensei/kochokoho/1014932/1014936/1039425/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-18T11:13:35.2522716+00:00",
+  "updatedUtc": "2026-12-20T17:14:35.5460239+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -24,8 +24,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002298f7-662e5b0a8aeb6\u0022",
-    "lastModifiedUtc": "2026-12-18T10:08:31Z"
+    "eTag": "\u00229964-66312f447bc5d\u0022",
+    "lastModifiedUtc": "2026-12-20T16:08:39Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

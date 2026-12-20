@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.kobe.lg.jp/a63551/shise/kocho/comment/iken/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-18T11:13:20.1802403+00:00",
+  "updatedUtc": "2026-12-20T17:14:12.3640036+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002242fb-6622aa7ce5951\u0022",
-    "lastModifiedUtc": "2026-12-09T03:00:03Z"
+    "eTag": "\u00224426-663120296f1df\u0022",
+    "lastModifiedUtc": "2026-12-20T15:01:04Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

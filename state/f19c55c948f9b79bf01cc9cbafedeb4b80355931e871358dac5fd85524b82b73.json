@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.ehime.jp/rss/20/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-18T11:13:46.4878693+00:00",
+  "updatedUtc": "2026-12-20T17:14:55.6715964+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-18T11:06:52Z"
+    "lastModifiedUtc": "2026-12-20T17:07:17Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

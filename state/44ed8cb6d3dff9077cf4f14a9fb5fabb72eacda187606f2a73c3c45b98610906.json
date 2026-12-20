@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.pref.nagano.lg.jp/kensei/koho/pressreleases/pressreleases.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-18T11:13:49.8487912+00:00",
+  "updatedUtc": "2026-12-20T17:15:01.9299934+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-18T08:04:06Z"
+    "lastModifiedUtc": "2026-12-20T14:39:59Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

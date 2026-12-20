@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.niigata.lg.jp/shisei/kocho/public/bosyuseisaku.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-18T11:13:28.3591936+00:00",
+  "updatedUtc": "2026-12-20T17:14:24.7090397+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-10-02T08:03:34Z"
+    "lastModifiedUtc": "2026-12-20T15:00:57Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

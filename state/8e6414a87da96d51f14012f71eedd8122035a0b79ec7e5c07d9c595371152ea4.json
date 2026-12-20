@@ -2,20 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.city.kitakyushu.lg.jp/index.rdf",
   "feedType": "rss",
-  "updatedUtc": "2026-12-18T11:13:49.050233+00:00",
+  "updatedUtc": "2026-12-20T17:15:00.7721398+00:00",
   "maxSeen": 500,
   "seen": [
     {
       "key": "27a764998b18fbb0a57d93442fe18a03",
-      "title": "「北九州市人権行政指針（第3次改訂素案）」に対する市民意見を募集します",
+      "title": "「北九州市人権行政指針・第3次改訂版（素案）」に対する市民意見を募集します",
       "firstUrl": "https://www.city.kitakyushu.lg.jp/contents/180_00024.html",
       "currentUrl": "https://www.city.kitakyushu.lg.jp/contents/180_00024.html",
       "firstSeenAt": "2026-12-02T08:54:19.3434251+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002211411-662e41b2ec570\u0022",
-    "lastModifiedUtc": "2026-12-18T08:15:08Z"
+    "eTag": "\u0022102c8-66312009eb17a\u0022",
+    "lastModifiedUtc": "2026-12-20T15:00:31Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

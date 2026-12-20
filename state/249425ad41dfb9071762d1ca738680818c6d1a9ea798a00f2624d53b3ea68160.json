@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagawa.lg.jp/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-18T11:13:50.2746837+00:00",
+  "updatedUtc": "2026-12-20T17:15:02.5927488+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022583e-662e4bdb799b1\u0022",
-    "lastModifiedUtc": "2026-12-18T09:00:35Z"
+    "eTag": "\u002257fa-663126a706736\u0022",
+    "lastModifiedUtc": "2026-12-20T15:30:06Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

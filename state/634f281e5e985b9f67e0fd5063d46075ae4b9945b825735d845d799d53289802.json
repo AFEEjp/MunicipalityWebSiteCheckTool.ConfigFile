@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/21/13213.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-18T11:13:25.1546656+00:00",
+  "updatedUtc": "2026-12-20T17:14:20.8227324+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00227ec2-662e5cd3acacc\u0022",
-    "lastModifiedUtc": "2026-12-18T10:16:30Z"
+    "eTag": "\u00227ec2-663131516fa2f\u0022",
+    "lastModifiedUtc": "2026-12-20T16:17:49Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
