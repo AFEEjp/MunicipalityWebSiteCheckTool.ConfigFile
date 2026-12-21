@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.kitakyushu.lg.jp/index.rdf",
   "feedType": "rss",
-  "updatedUtc": "2026-12-21T01:12:41.9379448+00:00",
+  "updatedUtc": "2026-12-21T08:47:25.2261793+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002210669-6631a61505afc\u0022",
-    "lastModifiedUtc": "2026-12-21T01:00:13Z"
+    "eTag": "\u002210659-66320639f8797\u0022",
+    "lastModifiedUtc": "2026-12-21T08:10:21Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

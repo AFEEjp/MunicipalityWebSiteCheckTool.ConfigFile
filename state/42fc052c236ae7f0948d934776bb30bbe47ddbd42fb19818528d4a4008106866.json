@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.okayama.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-21T01:12:38.3758026+00:00",
+  "updatedUtc": "2026-12-21T08:47:19.9871795+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,11 +11,18 @@
       "firstUrl": "https://www.pref.okayama.lg.jp/page/1066543.html",
       "currentUrl": "https://www.pref.okayama.lg.jp/page/1066543.html",
       "firstSeenAt": "2026-12-17T07:11:08.421472+00:00"
+    },
+    {
+      "key": "8f2772e4443d2e29e5217f253407b0ce",
+      "title": "健全化判断比率及び資金不足比率審査意見書",
+      "firstUrl": "https://www.pref.okayama.lg.jp/page/266074.html",
+      "currentUrl": "https://www.pref.okayama.lg.jp/page/266074.html",
+      "firstSeenAt": "2026-12-21T08:47:19.987874+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002211b05-6631a6e1fd170\u0022",
-    "lastModifiedUtc": "2026-12-21T01:03:48Z"
+    "eTag": "\u0022118f3-66320b41c9f0f\u0022",
+    "lastModifiedUtc": "2026-12-21T08:32:52Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
