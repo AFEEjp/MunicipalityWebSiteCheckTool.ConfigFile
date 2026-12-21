@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.setagaya.lg.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-20T21:30:41.1494242+00:00",
+  "updatedUtc": "2026-12-21T01:12:38.9960006+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00227fd4-66312014a1681\u0022",
-    "lastModifiedUtc": "2026-12-20T15:00:42Z"
+    "eTag": "\u0022806a-6631a6151c240\u0022",
+    "lastModifiedUtc": "2026-12-21T01:00:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

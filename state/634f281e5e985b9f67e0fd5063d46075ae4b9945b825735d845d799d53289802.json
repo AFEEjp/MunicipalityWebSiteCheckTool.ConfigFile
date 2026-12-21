@@ -2,12 +2,34 @@
   "version": 1,
   "feedUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/21/13213.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-20T21:30:05.6852923+00:00",
+  "updatedUtc": "2026-12-21T01:12:15.1989959+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "0738ba18de075e3d91c26eb6dc08b333",
+      "title": "山口県アルコール健康障害対策・ギャンブル等依存症対策推進計画（第2次）（素案）",
+      "firstUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/47/370486.html",
+      "currentUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/47/370486.html",
+      "firstSeenAt": "2026-12-21T01:12:15.2018377+00:00"
+    },
+    {
+      "key": "9b975a1b291b4faf1be80d4bae1409fa",
+      "title": "山口県大型児童館整備基本構想（素案）",
+      "firstUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/51/373792.html",
+      "currentUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/51/373792.html",
+      "firstSeenAt": "2026-12-21T01:12:15.202142+00:00"
+    },
+    {
+      "key": "e42fe97ed4440bdf5e42ad14b5fbe38a",
+      "title": "やまぐち文化芸術振興プラン（第4次）（素案）",
+      "firstUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/97/372010.html",
+      "currentUrl": "https://www.pref.yamaguchi.lg.jp/soshiki/97/372010.html",
+      "firstSeenAt": "2026-12-21T01:12:15.2021788+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u00227ec2-6631742a7e947\u0022",
-    "lastModifiedUtc": "2026-12-20T21:16:53Z"
+    "eTag": "\u00228f8f-66319e4e252e4\u0022",
+    "lastModifiedUtc": "2026-12-21T00:25:25Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

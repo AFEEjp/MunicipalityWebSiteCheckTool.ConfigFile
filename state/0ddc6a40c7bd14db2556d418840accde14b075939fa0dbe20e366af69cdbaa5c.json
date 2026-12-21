@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.kita.lg.jp/city-information/feedback/1014238/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-20T21:30:11.290596+00:00",
+  "updatedUtc": "2026-12-21T01:12:20.3048036+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -35,8 +35,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ec16-6631723e6fab1\u0022",
-    "lastModifiedUtc": "2026-12-20T21:08:18Z"
+    "eTag": "\u0022ec16-6631a7e8440ab\u0022",
+    "lastModifiedUtc": "2026-12-21T01:08:23Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

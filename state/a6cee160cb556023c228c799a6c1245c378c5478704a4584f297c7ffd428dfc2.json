@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukushima.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-20T21:30:45.2754707+00:00",
+  "updatedUtc": "2026-12-21T01:12:42.232491+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002212458-6631719b93ed2\u0022",
-    "lastModifiedUtc": "2026-12-20T21:05:27Z"
+    "eTag": "\u002212204-6631a74c5616c\u0022",
+    "lastModifiedUtc": "2026-12-21T01:05:39Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

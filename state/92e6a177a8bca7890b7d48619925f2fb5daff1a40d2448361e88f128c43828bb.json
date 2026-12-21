@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.kitakyushu.lg.jp/contents/924_01294.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-20T21:30:26.9555575+00:00",
+  "updatedUtc": "2026-12-21T01:12:30.4316795+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,6 +11,13 @@
       "firstUrl": "https://www.city.kitakyushu.lg.jp/kyouiku/323_00013.html",
       "currentUrl": "https://www.city.kitakyushu.lg.jp/kyouiku/323_00013.html",
       "firstSeenAt": "2026-09-17T06:43:11.6417694+00:00"
+    },
+    {
+      "key": "27a764998b18fbb0a57d93442fe18a03",
+      "title": "北九州市人権行政指針 第3次改訂版（素案）",
+      "firstUrl": "https://www.city.kitakyushu.lg.jp/contents/180_00024.html",
+      "currentUrl": "https://www.city.kitakyushu.lg.jp/contents/180_00024.html",
+      "firstSeenAt": "2026-12-21T01:12:30.4339167+00:00"
     }
   ],
   "httpCache": {},
@@ -20,7 +27,7 @@
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
     "currentFingerprint": "migration-text-only|f949167cacc0214f1ff149fc3e7055075be9de299051e446aa03131365f415c7",
-    "consecutiveCount": 220,
+    "consecutiveCount": 221,
     "lastReason": "migration-text-only",
     "lastConfidence": "low",
     "lastNotifiedFingerprint": "migration-text-only|f949167cacc0214f1ff149fc3e7055075be9de299051e446aa03131365f415c7",
