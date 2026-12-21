@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kyoto.jp/comment/",
   "feedType": "html",
-  "updatedUtc": "2026-12-21T08:46:37.7250933+00:00",
+  "updatedUtc": "2026-12-21T18:52:39.3307208+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,6 +14,7 @@
     }
   ],
   "httpCache": {
+    "eTag": "\u00225243-6631d488262c6\u0022",
     "lastModifiedUtc": "2026-12-21T04:28:01Z"
   },
   "consecutiveFailures": 0,

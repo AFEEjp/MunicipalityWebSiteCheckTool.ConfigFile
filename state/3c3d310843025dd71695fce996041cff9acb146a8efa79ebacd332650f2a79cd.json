@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.suginami.tokyo.jp/s013/1310.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-21T08:46:58.3079825+00:00",
+  "updatedUtc": "2026-12-21T18:52:56.6792541+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002244a5-6620c7b90ee4b\u0022",
-    "lastModifiedUtc": "2026-12-07T15:00:12Z"
+    "eTag": "\u00224875-66321bad16ca0\u0022",
+    "lastModifiedUtc": "2026-12-21T09:46:19Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.mie.lg.jp/KOUKAI/33773024450.htm",
   "feedType": "html",
-  "updatedUtc": "2026-12-21T08:46:38.3100847+00:00",
+  "updatedUtc": "2026-12-21T18:52:39.4928925+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00220d31bfea48edd1:0\u0022",
-    "lastModifiedUtc": "2026-12-18T04:05:18Z"
+    "eTag": "\u002280422a976091dd1:0\u0022",
+    "lastModifiedUtc": "2026-12-21T15:33:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

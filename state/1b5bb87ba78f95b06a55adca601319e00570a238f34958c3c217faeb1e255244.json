@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shinagawa.tokyo.jp/news/newslist.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-21T08:46:52.0677689+00:00",
+  "updatedUtc": "2026-12-21T18:52:52.1312323+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022e61f-6631fcf6e5aab\u0022",
-    "lastModifiedUtc": "2026-12-21T07:28:55Z"
+    "eTag": "\u0022e70b-663264e2acd89\u0022",
+    "lastModifiedUtc": "2026-12-21T15:13:51Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

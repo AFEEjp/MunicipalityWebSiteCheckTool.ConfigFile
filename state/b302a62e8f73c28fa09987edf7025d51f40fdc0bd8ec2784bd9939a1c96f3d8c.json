@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-21T08:47:07.5719824+00:00",
+  "updatedUtc": "2026-12-21T18:53:02.5021585+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022e64c-66200e9f4051c\u0022",
-    "lastModifiedUtc": "2026-12-07T01:12:04Z"
+    "eTag": "\u0022e443-663262bbe2325\u0022",
+    "lastModifiedUtc": "2026-12-21T15:04:14Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
