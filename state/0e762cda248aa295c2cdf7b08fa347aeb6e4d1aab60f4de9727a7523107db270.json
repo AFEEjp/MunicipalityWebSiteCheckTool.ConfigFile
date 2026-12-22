@@ -1,8 +1,8 @@
 ﻿{
   "version": 1,
-  "feedUrl": "https://www.pref.kagawa.lg.jp/cgi-bin/page/list.php?tpl_type=2\u0026page_type=9",
+  "feedUrl": "https://www.pref.kagawa.lg.jp/list/1001511.html?tpl_type=2\u0026page_type=9",
   "feedType": "html",
-  "updatedUtc": "2026-12-21T18:53:05.5413438+00:00",
+  "updatedUtc": "2026-12-22T01:20:38.8969143+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -55,12 +55,18 @@
       "firstSeenAt": "2026-12-04T07:51:55.2500105+00:00"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "eTag": "\u002213339e-6632e926d1142\u0022",
+    "lastModifiedUtc": "2026-12-22T01:05:36Z"
+  },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
-    "consecutiveCount": 0
+    "currentFingerprint": "migration-text-only|8124605aec98c19dd0f1372f7eab358fa2410fc3929889b8c44efabed8a1131b",
+    "consecutiveCount": 1,
+    "lastReason": "migration-text-only",
+    "lastConfidence": "low"
   }
 }

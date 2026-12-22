@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.minato.tokyo.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-21T18:53:12.768715+00:00",
+  "updatedUtc": "2026-12-22T01:20:48.1337928+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00229cd2-66320768a6aad\u0022",
-    "lastModifiedUtc": "2026-12-21T08:15:39Z"
+    "eTag": "\u00229c80-6632eb433a73d\u0022",
+    "lastModifiedUtc": "2026-12-22T01:15:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
