@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.cfa.go.jp/news",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T01:20:09.2583778+00:00",
+  "updatedUtc": "2026-12-22T08:46:26.5941748+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00221797901242-gzip\u0022",
-    "lastModifiedUtc": "2026-12-22T01:00:42Z"
+    "eTag": "\u00221797922581-gzip\u0022",
+    "lastModifiedUtc": "2026-12-22T06:56:21Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

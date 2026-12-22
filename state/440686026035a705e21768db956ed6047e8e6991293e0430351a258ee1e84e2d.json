@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.gunma.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T01:20:49.7736067+00:00",
+  "updatedUtc": "2026-12-22T08:47:10.076588+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00229b06549d\u0022",
-    "lastModifiedUtc": "2026-12-22T00:04:38Z"
+    "eTag": "\u0022d4ceacf1\u0022",
+    "lastModifiedUtc": "2026-12-22T08:04:14Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.shiga.lg.jp/bj00/10105.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T01:20:28.2890965+00:00",
+  "updatedUtc": "2026-12-22T08:46:47.695701+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -25,11 +25,17 @@
       "firstUrl": "https://www.pref.shiga.lg.jp/cg00/press-release/24880.html",
       "currentUrl": "https://www.pref.shiga.lg.jp/cg00/press-release/24880.html",
       "firstSeenAt": "2026-09-17T04:48:22.291992+00:00"
+    },
+    {
+      "key": "dbb32434abbc514113a3b9915b20103d",
+      "title": "滋賀県依存症総合対策計画中間見直し（素案）のご意見募集ページ",
+      "firstUrl": "https://www.pref.shiga.lg.jp/ec00/press-release/35397.html",
+      "currentUrl": "https://www.pref.shiga.lg.jp/ec00/press-release/35397.html",
+      "firstSeenAt": "2026-12-22T08:46:47.6988665+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00227092-662e2a3a1a828\u0022",
-    "lastModifiedUtc": "2026-12-18T06:30:07Z"
+    "lastModifiedUtc": "2026-12-22T04:15:14Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

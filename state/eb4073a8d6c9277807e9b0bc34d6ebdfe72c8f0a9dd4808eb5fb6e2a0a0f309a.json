@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.musashino.lg.jp/shiseijoho/ikenboshu_enquete/public_comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T01:20:23.3857838+00:00",
+  "updatedUtc": "2026-12-22T08:46:42.2745385+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022a3f6-6632d01119f30\u0022",
-    "lastModifiedUtc": "2026-12-21T23:13:22Z"
+    "eTag": "\u0022a3f6-663305c36ac9f\u0022",
+    "lastModifiedUtc": "2026-12-22T03:13:36Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

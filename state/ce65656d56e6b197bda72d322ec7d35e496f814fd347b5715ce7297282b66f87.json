@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.saga.lg.jp/new_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T01:20:39.324575+00:00",
+  "updatedUtc": "2026-12-22T08:46:58.2510728+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00226afd1277b191dd1:0\u0022",
-    "lastModifiedUtc": "2026-12-22T01:12:08Z"
+    "eTag": "\u0022e4d96d77ea91dd1:0\u0022",
+    "lastModifiedUtc": "2026-12-22T08:00:10Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.saitama.lg.jp/a0301/kenminc/bosyuu.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T01:20:10.8472857+00:00",
+  "updatedUtc": "2026-12-22T08:46:28.3692961+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00225974-662a6b5b52079\u0022",
-    "lastModifiedUtc": "2026-12-15T07:00:12Z"
+    "eTag": "\u00225986-663345ca1c27b\u0022",
+    "lastModifiedUtc": "2026-12-22T08:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

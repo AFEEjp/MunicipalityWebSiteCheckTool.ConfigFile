@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.pref.nagasaki.jp/public-comments/",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T01:20:35.3920893+00:00",
+  "updatedUtc": "2026-12-22T08:46:54.4519997+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022d6d5-6632da963f5b7-gzip\u0022",
+    "eTag": "\u0022d6d5-6632da963f5b7\u0022",
     "lastModifiedUtc": "2026-12-22T00:00:26Z"
   },
   "consecutiveFailures": 0,

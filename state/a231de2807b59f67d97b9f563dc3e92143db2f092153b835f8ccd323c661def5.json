@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.toyama.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T01:20:42.3137442+00:00",
+  "updatedUtc": "2026-12-22T08:47:02.6972047+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00221e5b-6632ddd983cc1\u0022",
-    "lastModifiedUtc": "2026-12-22T00:15:02Z"
+    "eTag": "\u0022209f-66334271a3ceb\u0022",
+    "lastModifiedUtc": "2026-12-22T07:45:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

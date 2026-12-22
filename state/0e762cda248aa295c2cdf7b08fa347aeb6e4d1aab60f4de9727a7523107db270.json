@@ -1,8 +1,8 @@
 ﻿{
   "version": 1,
-  "feedUrl": "https://www.pref.kagawa.lg.jp/list/1001511.html?tpl_type=2\u0026page_type=9",
+  "feedUrl": "https://www.pref.kagawa.lg.jp/list/1022140.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T01:20:38.8969143+00:00",
+  "updatedUtc": "2026-12-22T08:46:57.0927238+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -53,20 +53,38 @@
       "firstUrl": "https://www.pref.kagawa.lg.jp/kenmin/sankaku/topics/20261204.html",
       "currentUrl": "https://www.pref.kagawa.lg.jp/kenmin/sankaku/topics/20261204.html",
       "firstSeenAt": "2026-12-04T07:51:55.2500105+00:00"
+    },
+    {
+      "key": "7138e722aa88b86af53198f7921d185c",
+      "title": "第5次かがわ男女共同参画プラン（素案）",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1029643.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1029643.html",
+      "firstSeenAt": "2026-12-22T08:46:57.0976816+00:00"
+    },
+    {
+      "key": "b74afe04890106e64ac14fea09db4e1f",
+      "title": "香川県こども計画（素案）のパブリック・コメント（意見公募）実施結果",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/1028221/1028223/1021737.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/1028221/1028223/1021737.html",
+      "firstSeenAt": "2026-12-22T08:46:57.0979067+00:00"
+    },
+    {
+      "key": "4a18f5480dfb8ad5d9ade67665cab44d",
+      "title": "香川県人権教育・啓発に関する基本計画（改正素案）",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1029650.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1029650.html",
+      "firstSeenAt": "2026-12-22T08:46:57.0980117+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002213339e-6632e926d1142\u0022",
-    "lastModifiedUtc": "2026-12-22T01:05:36Z"
+    "eTag": "\u002219244-66334701732cd\u0022",
+    "lastModifiedUtc": "2026-12-22T08:05:30Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
-    "currentFingerprint": "migration-text-only|8124605aec98c19dd0f1372f7eab358fa2410fc3929889b8c44efabed8a1131b",
-    "consecutiveCount": 1,
-    "lastReason": "migration-text-only",
-    "lastConfidence": "low"
+    "consecutiveCount": 0
   }
 }

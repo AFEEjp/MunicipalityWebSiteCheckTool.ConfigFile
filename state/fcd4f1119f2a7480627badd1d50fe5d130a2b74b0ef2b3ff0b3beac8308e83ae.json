@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.fuji.shizuoka.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T01:20:51.2798181+00:00",
+  "updatedUtc": "2026-12-22T08:47:11.2227047+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002289aa-6631dbafbca03\u0022",
-    "lastModifiedUtc": "2026-12-21T05:00:02Z"
+    "eTag": "\u0022897a-663345c9f1b16\u0022",
+    "lastModifiedUtc": "2026-12-22T08:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
