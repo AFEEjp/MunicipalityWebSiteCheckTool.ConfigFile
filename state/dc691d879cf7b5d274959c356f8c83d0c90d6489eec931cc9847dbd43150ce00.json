@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.itabashi.tokyo.jp/rss/news_release.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T08:47:08.0628654+00:00",
+  "updatedUtc": "2026-12-22T16:41:11.0729392+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002210c1c-663304b3545d0\u0022",
-    "lastModifiedUtc": "2026-12-22T03:08:51Z"
+    "eTag": "\u002210c53-6633a6b3a765c\u0022",
+    "lastModifiedUtc": "2026-12-22T15:13:38Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
