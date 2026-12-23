@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.fukui.lg.jp/doc/kouho/pabukome/publicjissi2.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T21:54:17.6959513+00:00",
+  "updatedUtc": "2026-12-23T02:12:48.7681839+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "d0c63d088b67834a5d057844c168c268",
+      "title": "福井県人権尊重の社会づくり条例の一部改正 (案)",
+      "firstUrl": "https://www.pref.fukui.lg.jp/doc/tihuku/jinkenjyoureikaisei.html",
+      "currentUrl": "https://www.pref.fukui.lg.jp/doc/tihuku/jinkenjyoureikaisei.html",
+      "firstSeenAt": "2026-12-23T02:12:48.772472+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u0022e443-663262bbe2325\u0022",
-    "lastModifiedUtc": "2026-12-21T15:04:14Z"
+    "eTag": "\u0022ea4f-66341f13870ed\u0022",
+    "lastModifiedUtc": "2026-12-23T00:12:11Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

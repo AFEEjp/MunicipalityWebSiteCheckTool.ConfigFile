@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/kocho/public/public-jyokyo.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T21:54:16.0939838+00:00",
+  "updatedUtc": "2026-12-23T02:12:48.041832+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ce64-6628e336d8fb1-gzip\u0022",
-    "lastModifiedUtc": "2026-12-14T01:45:47Z"
+    "eTag": "\u0022ce69-66341cc342613-gzip\u0022",
+    "lastModifiedUtc": "2026-12-23T00:01:50Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

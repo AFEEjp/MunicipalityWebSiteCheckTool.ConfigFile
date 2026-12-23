@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T21:54:23.0693106+00:00",
+  "updatedUtc": "2026-12-23T02:12:55.3037339+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -95,11 +95,18 @@
       "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000251\u0026Mode=0",
       "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000251\u0026Mode=0",
       "firstSeenAt": "2026-12-18T05:08:47.504256+00:00"
+    },
+    {
+      "key": "289c695aee3cf13557d175d32fbbbec0",
+      "title": "「青少年インターネット環境整備法の在り方等に関する報告書」等に対する意見募集について",
+      "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000252\u0026Mode=0",
+      "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000252\u0026Mode=0",
+      "firstSeenAt": "2026-12-23T02:12:55.3047833+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002214d3b52d21c4c42ffc20acc3e4179a5b-1-gzip\u0022",
-    "lastModifiedUtc": "2026-12-22T00:01:19Z"
+    "eTag": "\u0022bdc937a129d1bc76051af22945de4f62-1-gzip\u0022",
+    "lastModifiedUtc": "2026-12-23T00:01:01Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

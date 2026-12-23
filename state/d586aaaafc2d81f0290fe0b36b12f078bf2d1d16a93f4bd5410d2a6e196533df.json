@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.meguro.tokyo.jp/oshirase/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T21:54:30.1171697+00:00",
+  "updatedUtc": "2026-12-23T02:13:03.1669622+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022a1ea-6633a3f428c5b\u0022",
-    "lastModifiedUtc": "2026-12-22T15:01:20Z"
+    "eTag": "\u0022a235-66341c65a0db1\u0022",
+    "lastModifiedUtc": "2026-12-23T00:00:12Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

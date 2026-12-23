@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.okayama.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T21:54:26.9925437+00:00",
+  "updatedUtc": "2026-12-23T02:12:59.1258291+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022117de-6633fed6e91b4\u0022",
-    "lastModifiedUtc": "2026-12-22T21:47:57Z"
+    "eTag": "\u00221186b-663438095d2ae\u0022",
+    "lastModifiedUtc": "2026-12-23T02:03:51Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

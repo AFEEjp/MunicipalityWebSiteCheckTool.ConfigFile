@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.city.yamaga.kumamoto.jp/new_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T21:54:31.7048213+00:00",
+  "updatedUtc": "2026-12-23T02:13:05.0714924+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "554e5c0b6c4d9a659a79b8a0908e76c0",
+      "title": "第４次山鹿市男女共同参画計画(素案)に関するパブリックコメント(意見募集)について",
+      "firstUrl": "https://www.city.yamaga.kumamoto.jp/kiji0033366/index.html",
+      "currentUrl": "https://www.city.yamaga.kumamoto.jp/kiji0033366/index.html",
+      "firstSeenAt": "2026-12-23T02:13:05.0719699+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u002276b818b2592dd1:0\u0022",
-    "lastModifiedUtc": "2026-12-22T15:03:04Z"
+    "eTag": "\u0022c19ca1487e92dd1:0\u0022",
+    "lastModifiedUtc": "2026-12-23T01:38:17Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

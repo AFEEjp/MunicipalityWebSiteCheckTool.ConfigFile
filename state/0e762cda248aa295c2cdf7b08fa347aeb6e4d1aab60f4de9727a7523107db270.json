@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagawa.lg.jp/list/1022140.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-22T21:54:21.2096789+00:00",
+  "updatedUtc": "2026-12-23T02:12:52.6738252+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -77,8 +77,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002218f7e-6633f5579d579\u0022",
-    "lastModifiedUtc": "2026-12-22T21:05:28Z"
+    "eTag": "\u002218f7e-6634386656624\u0022",
+    "lastModifiedUtc": "2026-12-23T02:05:29Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

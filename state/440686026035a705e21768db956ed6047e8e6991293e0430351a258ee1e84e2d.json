@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.gunma.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-22T21:54:32.1361302+00:00",
+  "updatedUtc": "2026-12-23T02:13:04.9824422+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "72c725794b573349be85c93965027390",
+      "title": "第5次群馬県犯罪被害者等基本計画（素案）に関する意見募集について（生活こども課）",
+      "firstUrl": "https://www.pref.gunma.jp/site/houdou/787012.html",
+      "currentUrl": "https://www.pref.gunma.jp/site/houdou/787012.html",
+      "firstSeenAt": "2026-12-23T02:13:04.9843192+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u0022e80136de\u0022",
-    "lastModifiedUtc": "2026-12-22T21:33:39Z"
+    "eTag": "\u00229ba5cfb8\u0022",
+    "lastModifiedUtc": "2026-12-23T00:48:34Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
