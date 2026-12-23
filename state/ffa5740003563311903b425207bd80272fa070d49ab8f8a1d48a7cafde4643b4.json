@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.sapporo.jp/s004/23130.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-23T09:50:37.7966206+00:00",
+  "updatedUtc": "2026-12-23T17:12:40.5452717+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00226a07-6631a2b2c88ed\u0022",
-    "lastModifiedUtc": "2026-12-21T00:45:04Z"
+    "eTag": "\u00226a26-6634ac7e27ed0\u0022",
+    "lastModifiedUtc": "2026-12-23T10:44:52Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

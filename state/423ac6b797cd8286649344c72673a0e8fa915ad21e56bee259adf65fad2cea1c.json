@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.niigata.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T09:51:16.8356041+00:00",
+  "updatedUtc": "2026-12-23T17:13:19.8324339+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -42,8 +42,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ad6f-66349c41f2781-gzip\u0022",
-    "lastModifiedUtc": "2026-12-23T09:32:14Z"
+    "eTag": "\u0022ad6f-663500d6c8a34-gzip\u0022",
+    "lastModifiedUtc": "2026-12-23T17:02:14Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

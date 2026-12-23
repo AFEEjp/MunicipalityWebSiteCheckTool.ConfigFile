@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.osaka.lg.jp/o070050/fumin/public/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-23T09:50:43.8831819+00:00",
+  "updatedUtc": "2026-12-23T17:12:47.1206048+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00224604-66331da97fb21\u0022",
-    "lastModifiedUtc": "2026-12-22T05:00:32Z"
+    "eTag": "\u0022449b-6634e5887b332\u0022",
+    "lastModifiedUtc": "2026-12-23T15:00:04Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

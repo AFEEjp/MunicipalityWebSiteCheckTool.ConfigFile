@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.gifu.lg.jp/page/203.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-23T09:50:46.5413313+00:00",
+  "updatedUtc": "2026-12-23T17:12:50.0835922+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -39,11 +39,18 @@
       "firstUrl": "https://www.pref.gifu.lg.jp/page/531034.html",
       "currentUrl": "https://www.pref.gifu.lg.jp/page/531034.html",
       "firstSeenAt": "2026-12-15T16:43:56.6538894+00:00"
+    },
+    {
+      "key": "99e8d51ac4439aedaf787f022c8e25f4",
+      "title": "岐阜県文化芸術振興基本計画（案）",
+      "firstUrl": "https://www.pref.gifu.lg.jp/page/532178.html",
+      "currentUrl": "https://www.pref.gifu.lg.jp/page/532178.html",
+      "firstSeenAt": "2026-12-23T17:12:50.0891361+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ae52-663496d506213\u0022",
-    "lastModifiedUtc": "2026-12-23T09:07:58Z"
+    "eTag": "\u0022b0a8-6634e5bd40550\u0022",
+    "lastModifiedUtc": "2026-12-23T15:00:59Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

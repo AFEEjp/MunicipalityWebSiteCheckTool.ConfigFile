@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.tochigi.lg.jp/c05/pref/kouhou/paburikku/ichiran.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-23T09:50:58.4526109+00:00",
+  "updatedUtc": "2026-12-23T17:13:01.321318+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00225d92\u0022",
-    "lastModifiedUtc": "2026-12-22T00:35:44Z"
+    "eTag": "\u00225fba\u0022",
+    "lastModifiedUtc": "2026-12-23T13:35:29Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
