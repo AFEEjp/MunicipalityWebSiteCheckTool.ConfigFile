@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.town.samukawa.kanagawa.jp/news.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-23T02:12:46.406868+00:00",
+  "updatedUtc": "2026-12-23T09:51:03.2486941+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00226b07eaf6-113a4\u0022",
-    "lastModifiedUtc": "2026-11-26T08:16:54Z"
+    "eTag": "\u00226b2b8395-113a4\u0022",
+    "lastModifiedUtc": "2026-12-23T08:17:25Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

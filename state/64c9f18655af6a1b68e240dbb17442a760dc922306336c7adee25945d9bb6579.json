@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.gifu.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T02:12:57.630642+00:00",
+  "updatedUtc": "2026-12-23T09:51:14.8048297+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -18,11 +18,18 @@
       "firstUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/528871.html",
       "currentUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/528871.html",
       "firstSeenAt": "2026-11-25T12:43:04.7507174+00:00"
+    },
+    {
+      "key": "e8b733e4e450d7c234be29e22ba227aa",
+      "title": "「岐阜県文化芸術振興基本計画（案）」に対する県民意見募集（パブリック・コメント）を実施します",
+      "firstUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/532236.html",
+      "currentUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/532236.html",
+      "firstSeenAt": "2026-12-23T09:51:14.8089735+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002211572-663437d5990a2\u0022",
-    "lastModifiedUtc": "2026-12-23T02:02:57Z"
+    "eTag": "\u00221145d-66349f940b6f3\u0022",
+    "lastModifiedUtc": "2026-12-23T09:47:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

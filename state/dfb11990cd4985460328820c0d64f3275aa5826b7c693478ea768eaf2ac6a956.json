@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.katsushika.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T02:13:03.5364911+00:00",
+  "updatedUtc": "2026-12-23T09:51:20.0452393+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,11 +11,18 @@
       "firstUrl": "https://www.city.katsushika.lg.jp/information/1000084/1006016/1044215/index.html",
       "currentUrl": "https://www.city.katsushika.lg.jp/information/1000084/1006016/1044215/index.html",
       "firstSeenAt": "2026-12-08T16:38:27.4698778+00:00"
+    },
+    {
+      "key": "6958f3377afa87c1078d266c0da69e5e",
+      "title": "児童手当 額改定請求書 乳幼児／子ども／高校生等医療証交付申請書 かつしか出産応援給付金請求書",
+      "firstUrl": "https://www.city.katsushika.lg.jp/online/1007359/1030293/1007380/1007584.html",
+      "currentUrl": "https://www.city.katsushika.lg.jp/online/1007359/1030293/1007380/1007584.html",
+      "firstSeenAt": "2026-12-23T09:51:20.0483833+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002210585-663412e2af506\u0022",
-    "lastModifiedUtc": "2026-12-22T23:17:38Z"
+    "eTag": "\u0022106aa-66348b708cb16\u0022",
+    "lastModifiedUtc": "2026-12-23T08:16:59Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

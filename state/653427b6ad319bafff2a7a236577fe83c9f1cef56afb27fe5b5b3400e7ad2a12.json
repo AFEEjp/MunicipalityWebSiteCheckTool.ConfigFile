@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.nagoya.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T02:13:00.3058229+00:00",
+  "updatedUtc": "2026-12-23T09:51:16.6196399+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022118d2-6633a8305feb6\u0022",
-    "lastModifiedUtc": "2026-12-22T15:20:17Z"
+    "eTag": "\u00221191a-663449342d31c\u0022",
+    "lastModifiedUtc": "2026-12-23T03:20:39Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

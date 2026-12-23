@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kochi.lg.jp/category/bunya/kenseijoho/public_comment/",
   "feedType": "html",
-  "updatedUtc": "2026-12-23T02:12:53.1851019+00:00",
+  "updatedUtc": "2026-12-23T09:51:09.6093162+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00226b20a2fb-743f\u0022",
-    "lastModifiedUtc": "2026-12-15T02:16:27Z"
+    "eTag": "\u00226b2b8dc5-9387\u0022",
+    "lastModifiedUtc": "2026-12-23T09:00:53Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

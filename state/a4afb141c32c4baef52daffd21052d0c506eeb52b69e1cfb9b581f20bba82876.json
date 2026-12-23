@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.iwate.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T02:12:58.2633904+00:00",
+  "updatedUtc": "2026-12-23T09:51:15.5501565+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022115c8-6634309745043\u0022",
-    "lastModifiedUtc": "2026-12-23T01:30:32Z"
+    "eTag": "\u002211623-663480e6f5c67\u0022",
+    "lastModifiedUtc": "2026-12-23T07:29:51Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

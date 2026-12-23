@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.kawasaki.jp/main/rss/rss.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T02:13:04.2514502+00:00",
+  "updatedUtc": "2026-12-23T09:51:20.5826177+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-23T02:02:38Z"
+    "lastModifiedUtc": "2026-12-23T09:32:49Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
