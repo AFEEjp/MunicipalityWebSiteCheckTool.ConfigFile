@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.musashino.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T17:13:22.6915893+00:00",
+  "updatedUtc": "2026-12-23T22:54:11.7499208+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -63,7 +63,7 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002211715-6634ea51d909e\u0022",
+    "eTag": "\u002211715-6634ea51cf040\u0022",
     "lastModifiedUtc": "2026-12-23T15:21:29Z"
   },
   "consecutiveFailures": 0,
