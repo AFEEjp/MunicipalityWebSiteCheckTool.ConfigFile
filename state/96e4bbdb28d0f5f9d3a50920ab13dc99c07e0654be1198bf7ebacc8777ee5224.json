@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.ebina.kanagawa.jp/koho/public/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-24T10:16:07.9079373+00:00",
+  "updatedUtc": "2026-12-24T17:41:15.493615+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -63,8 +63,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022b005-6635d83adca0d\u0022",
-    "lastModifiedUtc": "2026-12-24T09:05:52Z"
+    "eTag": "\u0022b005-663629da462f0\u0022",
+    "lastModifiedUtc": "2026-12-24T15:11:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

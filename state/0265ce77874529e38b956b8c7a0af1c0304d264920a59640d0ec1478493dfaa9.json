@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.saitama.lg.jp/006/002/008/002/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-24T10:15:50.0781365+00:00",
+  "updatedUtc": "2026-12-24T17:40:52.0517123+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002223f634-7f78-6634e8a872f92\u0022",
-    "lastModifiedUtc": "2026-12-23T15:14:02Z"
+    "eTag": "\u002223f634-7e24-66362ae345f8a\u0022",
+    "lastModifiedUtc": "2026-12-24T15:15:40Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.kita.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-24T10:16:18.211198+00:00",
+  "updatedUtc": "2026-12-24T17:41:29.0333747+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002210fbf-6635e62890269\u0022",
-    "lastModifiedUtc": "2026-12-24T10:08:11Z"
+    "eTag": "\u0022107b0-66362a6f20704\u0022",
+    "lastModifiedUtc": "2026-12-24T15:13:39Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

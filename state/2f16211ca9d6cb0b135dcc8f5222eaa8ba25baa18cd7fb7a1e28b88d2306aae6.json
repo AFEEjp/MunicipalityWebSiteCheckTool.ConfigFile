@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.minato.tokyo.jp/kouchou/kuse/kocho/kuseiken/boshu.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-24T10:16:02.8654404+00:00",
+  "updatedUtc": "2026-12-24T17:41:07.4933279+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002247b3-6634e58a16d53\u0022",
-    "lastModifiedUtc": "2026-12-23T15:00:05Z"
+    "eTag": "\u00224847-6636276bef18f\u0022",
+    "lastModifiedUtc": "2026-12-24T15:00:10Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
