@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.chiba.lg.jp/cate/kt/kenminsanka/ikenboshuu/iken/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-24T17:40:49.6661031+00:00",
+  "updatedUtc": "2026-12-24T22:47:11.9773508+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022a96b-663629106e675\u0022",
-    "lastModifiedUtc": "2026-12-24T15:07:31Z"
+    "eTag": "\u0022a96b-66365d8888186\u0022",
+    "lastModifiedUtc": "2026-12-24T19:02:15Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
