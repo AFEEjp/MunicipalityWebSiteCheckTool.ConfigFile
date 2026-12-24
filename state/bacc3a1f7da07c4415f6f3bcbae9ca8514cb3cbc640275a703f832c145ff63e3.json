@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.chuo.lg.jp/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-24T03:12:03.2567178+00:00",
+  "updatedUtc": "2026-12-24T10:16:18.9002866+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00221ec2-66347d9a68278\u0022",
-    "lastModifiedUtc": "2026-12-23T07:15:05Z"
+    "eTag": "\u00221e76-6635c62b9ee46\u0022",
+    "lastModifiedUtc": "2026-12-24T07:45:04Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
