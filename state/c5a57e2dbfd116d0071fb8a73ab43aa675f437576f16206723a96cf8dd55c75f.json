@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.hiroshima.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T22:54:08.1732314+00:00",
+  "updatedUtc": "2026-12-24T03:12:01.2443849+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002211e11-66354bad776e6\u0022",
-    "lastModifiedUtc": "2026-12-23T22:37:03Z"
+    "eTag": "\u002212159-663585cb43177\u0022",
+    "lastModifiedUtc": "2026-12-24T02:57:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

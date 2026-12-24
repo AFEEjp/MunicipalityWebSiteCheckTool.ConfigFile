@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-23T22:54:04.1572545+00:00",
+  "updatedUtc": "2026-12-24T03:11:57.2894047+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -102,11 +102,18 @@
       "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000252\u0026Mode=0",
       "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000252\u0026Mode=0",
       "firstSeenAt": "2026-12-23T02:12:55.3047833+00:00"
+    },
+    {
+      "key": "203976c9c6263c8fa8a6bde3ed9da369",
+      "title": "児童福祉法施行規則の一部を改正する内閣府令案に関する御意見の募集について",
+      "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000254\u0026Mode=0",
+      "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000254\u0026Mode=0",
+      "firstSeenAt": "2026-12-24T03:11:57.2941407+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022bdc937a129d1bc76051af22945de4f62-1\u0022",
-    "lastModifiedUtc": "2026-12-23T00:01:01Z"
+    "eTag": "\u002298b9f298d3cfaa38962d36c7d328dc08-1-gzip\u0022",
+    "lastModifiedUtc": "2026-12-24T00:01:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
