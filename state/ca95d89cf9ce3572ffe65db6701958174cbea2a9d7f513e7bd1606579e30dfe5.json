@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-24T22:47:48.983661+00:00",
+  "updatedUtc": "2026-12-25T03:01:34.9480052+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -109,11 +109,18 @@
       "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000254\u0026Mode=0",
       "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=141000254\u0026Mode=0",
       "firstSeenAt": "2026-12-24T03:11:57.2941407+00:00"
+    },
+    {
+      "key": "bc58578c97322a3cdaba508bd8ba1322",
+      "title": "「知的財産推進計画2027」の策定に向けた意見募集について",
+      "firstUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=095261020\u0026Mode=0",
+      "currentUrl": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL\u0026id=095261020\u0026Mode=0",
+      "firstSeenAt": "2026-12-25T03:01:34.9509986+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002298b9f298d3cfaa38962d36c7d328dc08-1-gzip\u0022",
-    "lastModifiedUtc": "2026-12-24T00:01:13Z"
+    "eTag": "\u002242ae0a289266a10d50c7cbc4e69a7f41-1-gzip\u0022",
+    "lastModifiedUtc": "2026-12-25T00:01:16Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

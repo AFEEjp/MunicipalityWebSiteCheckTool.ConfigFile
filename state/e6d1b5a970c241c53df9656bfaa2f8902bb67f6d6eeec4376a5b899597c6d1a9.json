@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.sendai.jp/kochotoke-kocho/shise/koho/kocho/sonota/comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-24T22:47:19.9444091+00:00",
+  "updatedUtc": "2026-12-25T03:01:14.5557991+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -32,10 +32,17 @@
       "firstUrl": "https://www.city.sendai.jp/kodomo-kikaku/kurashi/kenkotofukushi/kosodate/keikaku/plan2025/public-comment.html",
       "currentUrl": "https://www.city.sendai.jp/kodomo-kikaku/kurashi/kenkotofukushi/kosodate/keikaku/plan2025/public-comment.html",
       "firstSeenAt": "2026-09-29T01:52:26.7898819+00:00"
+    },
+    {
+      "key": "8b5a53a4c408b7fb3c95efc0123abaff",
+      "title": "「仙台市文化財保存活用地域計画」（中間案）",
+      "firstUrl": "https://www.city.sendai.jp/kanri/tiikikeikaku-public-comment.html",
+      "currentUrl": "https://www.city.sendai.jp/kanri/tiikikeikaku-public-comment.html",
+      "firstSeenAt": "2026-12-25T03:01:14.5593035+00:00"
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-24T00:00:05Z"
+    "lastModifiedUtc": "2026-12-25T01:00:14Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
