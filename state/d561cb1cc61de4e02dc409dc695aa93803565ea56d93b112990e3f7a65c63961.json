@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.shizuoka.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-25T03:01:46.3708206+00:00",
+  "updatedUtc": "2026-12-25T10:19:31.1669621+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00228b60-663631ec73522\u0022",
-    "lastModifiedUtc": "2026-12-24T15:47:09Z"
+    "eTag": "\u00229470-6636d2be7eff2\u0022",
+    "lastModifiedUtc": "2026-12-25T03:46:39Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

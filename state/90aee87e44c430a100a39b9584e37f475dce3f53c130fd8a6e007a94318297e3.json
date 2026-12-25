@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.shiga.lg.jp/bj00/10105.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-25T03:01:26.4508425+00:00",
+  "updatedUtc": "2026-12-25T10:19:11.2321056+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -35,8 +35,7 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022898e-66359739375bb\u0022",
-    "lastModifiedUtc": "2026-12-24T04:15:02Z"
+    "lastModifiedUtc": "2026-12-25T04:15:12Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

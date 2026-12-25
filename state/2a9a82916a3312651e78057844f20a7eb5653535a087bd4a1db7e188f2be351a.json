@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.okinawa.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-25T03:01:44.91344+00:00",
+  "updatedUtc": "2026-12-25T10:19:29.256443+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022c795-6636c1d748df1\u0022",
-    "lastModifiedUtc": "2026-12-25T02:31:02Z"
+    "eTag": "\u0022c4be-66371fa61bb86\u0022",
+    "lastModifiedUtc": "2026-12-25T09:30:43Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

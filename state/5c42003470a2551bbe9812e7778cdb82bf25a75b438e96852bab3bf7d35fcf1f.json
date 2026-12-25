@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.wakayama.lg.jp/prefg/000200/ikenbosyu_index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-25T03:01:10.3241575+00:00",
+  "updatedUtc": "2026-12-25T10:18:56.9524616+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00224f8a-66341d3d24a1d\u0022",
-    "lastModifiedUtc": "2026-12-23T00:03:58Z"
+    "eTag": "\u002251f1-6636f178a7696\u0022",
+    "lastModifiedUtc": "2026-12-25T06:04:07Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.hino.lg.jp/rss.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-25T03:01:43.5604695+00:00",
+  "updatedUtc": "2026-12-25T10:19:27.8728117+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022ae05-6636a25985aee\u0022",
-    "lastModifiedUtc": "2026-12-25T00:10:08Z"
+    "eTag": "\u0022bb34-66371b29999bb\u0022",
+    "lastModifiedUtc": "2026-12-25T09:10:39Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.iwate.jp/public_comment/1097882/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-25T03:01:17.5184872+00:00",
+  "updatedUtc": "2026-12-25T10:19:02.2334046+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -77,11 +77,18 @@
       "firstUrl": "https://www.pref.iwate.jp/public_comment/1097882/1103575.html",
       "currentUrl": "https://www.pref.iwate.jp/public_comment/1097882/1103575.html",
       "firstSeenAt": "2026-12-08T16:38:03.2982707+00:00"
+    },
+    {
+      "key": "674ad425c448a85f898782aba096bd45",
+      "title": "岩手県アルコール健康障害・ギャンブル等依存症対策推進計画中間見直し（素案）についての意見募集",
+      "firstUrl": "https://www.pref.iwate.jp/public_comment/1097882/1104251.html",
+      "currentUrl": "https://www.pref.iwate.jp/public_comment/1097882/1104251.html",
+      "firstSeenAt": "2026-12-25T10:19:02.2374258+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u0022bb51-6636b2e5cbeaf\u0022",
-    "lastModifiedUtc": "2026-12-25T01:24:10Z"
+    "eTag": "\u0022c7ce-66371d9dee62a\u0022",
+    "lastModifiedUtc": "2026-12-25T09:21:37Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

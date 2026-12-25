@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kanagawa.jp/news/news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-25T03:01:45.0880064+00:00",
+  "updatedUtc": "2026-12-25T10:19:29.441242+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,7 +28,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-25T02:45:24Z"
+    "lastModifiedUtc": "2026-12-25T10:14:57Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
