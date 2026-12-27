@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.aomori.lg.jp/soshiki/soumu/koho/iken.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T19:40:18.3489253+00:00",
+  "updatedUtc": "2026-12-27T23:45:46.8298101+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-22T23:30:08Z"
+    "lastModifiedUtc": "2026-12-27T22:00:07Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

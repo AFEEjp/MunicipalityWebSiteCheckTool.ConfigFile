@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shizuoka.lg.jp/oshirase.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-27T19:40:28.888241+00:00",
+  "updatedUtc": "2026-12-27T23:46:08.7249185+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u002292fb-6639e30c189de\u0022",
-    "lastModifiedUtc": "2026-12-27T14:15:34Z"
+    "eTag": "\u00229343-663a5506b0bef\u0022",
+    "lastModifiedUtc": "2026-12-27T22:45:30Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shibuya.tokyo.jp/kusei/shisaku/public-comment-boshu/",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T19:40:09.6689871+00:00",
+  "updatedUtc": "2026-12-27T23:45:34.1044941+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {},
-  "consecutiveFailures": 0,
+  "consecutiveFailures": 1,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,

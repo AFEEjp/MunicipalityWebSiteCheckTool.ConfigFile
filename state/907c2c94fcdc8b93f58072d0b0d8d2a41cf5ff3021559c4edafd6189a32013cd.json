@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shibuya.tokyo.jp/contents/news/",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T19:40:09.522126+00:00",
+  "updatedUtc": "2026-12-27T23:45:33.8286084+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {},
-  "consecutiveFailures": 0,
+  "consecutiveFailures": 1,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,
