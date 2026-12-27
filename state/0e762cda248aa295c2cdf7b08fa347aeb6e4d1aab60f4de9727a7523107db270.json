@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagawa.lg.jp/list/1022140.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-25T10:19:18.3183354+00:00",
+  "updatedUtc": "2026-12-27T19:40:19.6883344+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -74,11 +74,18 @@
       "firstUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1029650.html",
       "currentUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1029650.html",
       "firstSeenAt": "2026-12-22T08:46:57.0980117+00:00"
+    },
+    {
+      "key": "90c2e1c04056030ace5690a0a52db317",
+      "title": "香川県アルコール健康障害・ギャンブル等依存症対策推進計画（素案）",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1030341.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/1028221/1028222/1030341.html",
+      "firstSeenAt": "2026-12-27T19:40:19.692121+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u002219a28-66371a010d86c\u0022",
-    "lastModifiedUtc": "2026-12-25T09:05:28Z"
+    "eTag": "\u002219bbd-663a23d8cf397\u0022",
+    "lastModifiedUtc": "2026-12-27T19:05:28Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

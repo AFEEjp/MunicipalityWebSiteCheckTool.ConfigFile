@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.hiroshima.lg.jp/soshiki/19/1177324369710.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-25T10:19:02.4843358+00:00",
+  "updatedUtc": "2026-12-27T19:40:03.6244439+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00227e4e-663636c505fe9\u0022",
-    "lastModifiedUtc": "2026-12-24T16:08:50Z"
+    "eTag": "\u00227e4e-6639fcb5d2357\u0022",
+    "lastModifiedUtc": "2026-12-27T16:10:23Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

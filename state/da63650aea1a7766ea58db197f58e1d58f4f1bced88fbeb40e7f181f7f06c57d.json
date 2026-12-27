@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.okayama.jp/rss/rss_topics_shisei.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-25T10:19:25.393525+00:00",
+  "updatedUtc": "2026-12-27T19:40:24.5468894+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -20,9 +20,11 @@
       "firstSeenAt": "2026-12-09T02:32:34.6235929+00:00"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "lastModifiedUtc": "2026-12-27T19:34:09Z"
+  },
   "consecutiveFailures": 0,
-  "rssHtmlMismatchCount": 1,
+  "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {

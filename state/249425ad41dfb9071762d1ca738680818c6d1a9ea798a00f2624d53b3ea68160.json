@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagawa.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-25T10:19:31.6932431+00:00",
+  "updatedUtc": "2026-12-27T19:40:29.4112794+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,11 +11,18 @@
       "firstUrl": "https://www.pref.kagawa.lg.jp/kenko/fukushi/1002814/1002830/1029496.html",
       "currentUrl": "https://www.pref.kagawa.lg.jp/kenko/fukushi/1002814/1002830/1029496.html",
       "firstSeenAt": "2026-12-23T17:13:26.1451535+00:00"
+    },
+    {
+      "key": "6c52e100b5e3bcb10f96fe1917476868",
+      "title": "「香川県子ども女性相談センター 電話録音・文字起こし要約システム構築業務」の仕様書（案）に対する意見等の招請について",
+      "firstUrl": "https://www.pref.kagawa.lg.jp/nyusatsu/nyusatsu-kosodate/1024493/1030625.html",
+      "currentUrl": "https://www.pref.kagawa.lg.jp/nyusatsu/nyusatsu-kosodate/1024493/1030625.html",
+      "firstSeenAt": "2026-12-27T19:40:29.4126305+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00224fd1-6636cd15f3c3f\u0022",
-    "lastModifiedUtc": "2026-12-25T03:21:20Z"
+    "eTag": "\u002256a9-6639f1b8f0789\u0022",
+    "lastModifiedUtc": "2026-12-27T15:21:13Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
