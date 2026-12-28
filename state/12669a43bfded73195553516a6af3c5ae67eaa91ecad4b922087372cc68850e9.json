@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.tokyo-nakano.lg.jp/kosodate/kyoikuiinkai/torikumi/public-comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T23:45:29.5779492+00:00",
+  "updatedUtc": "2026-12-28T06:07:18.4902057+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -49,9 +49,9 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-27T19:30:17Z"
+    "lastModifiedUtc": "2026-12-28T06:00:17Z"
   },
-  "consecutiveFailures": 1,
+  "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,

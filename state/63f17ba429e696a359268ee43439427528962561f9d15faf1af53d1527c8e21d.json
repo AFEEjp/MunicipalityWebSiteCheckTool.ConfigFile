@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://web.pref.hyogo.lg.jp/kk12/ac09_000000032.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T23:45:13.3930298+00:00",
+  "updatedUtc": "2026-12-28T06:07:06.4355223+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -11,11 +11,18 @@
       "firstUrl": "https://web.pref.hyogo.lg.jp/kk17/keikaku.html",
       "currentUrl": "https://web.pref.hyogo.lg.jp/kk17/keikaku.html",
       "firstSeenAt": "2026-09-17T06:42:45.0186817+00:00"
+    },
+    {
+      "key": "a48a75b2462345c77fcf885724f319d3",
+      "title": "兵庫県人権教育及び啓発に関する総合推進指針（改定案）",
+      "firstUrl": "https://web.pref.hyogo.lg.jp/kf06/jinkenshishinpc.html",
+      "currentUrl": "https://web.pref.hyogo.lg.jp/kf06/jinkenshishinpc.html",
+      "firstSeenAt": "2026-12-28T06:07:06.4435637+00:00"
     }
   ],
   "httpCache": {
-    "eTag": "\u00229426-6639ecffafd7f\u0022",
-    "lastModifiedUtc": "2026-12-27T15:00:05Z"
+    "eTag": "\u0022969e-663aa8be9f6a2\u0022",
+    "lastModifiedUtc": "2026-12-28T05:00:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

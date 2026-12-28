@@ -2,12 +2,20 @@
   "version": 1,
   "feedUrl": "https://www.pref.nara.lg.jp/press/press.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-27T23:45:56.3283401+00:00",
+  "updatedUtc": "2026-12-28T06:07:35.0357694+00:00",
   "maxSeen": 500,
-  "seen": [],
+  "seen": [
+    {
+      "key": "a39223a1f1e174d898befc70571024a0",
+      "title": "奈良県第３次こどもの貧困の解消に向けた対策及び第５次ひとり親家庭等自立促進計画（案）に対するパブリックコメント（県民の意見募集）について",
+      "firstUrl": "https://www.pref.nara.lg.jp/n055/p087024.html",
+      "currentUrl": "https://www.pref.nara.lg.jp/n055/p087024.html",
+      "firstSeenAt": "2026-12-28T06:07:35.0381067+00:00"
+    }
+  ],
   "httpCache": {
-    "eTag": "\u0022b8e4-6636faa707f47\u0022",
-    "lastModifiedUtc": "2026-12-25T06:45:12Z"
+    "eTag": "\u0022bf93-663a8a92a73f6\u0022",
+    "lastModifiedUtc": "2026-12-28T02:45:04Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

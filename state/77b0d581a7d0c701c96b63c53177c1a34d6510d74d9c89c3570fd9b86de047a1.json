@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.soumu.metro.tokyo.lg.jp/01soumu-johokokaika/jyuyokohyo/2",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T23:45:28.978537+00:00",
+  "updatedUtc": "2026-12-28T06:07:18.1219621+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,7 +28,7 @@
     }
   ],
   "httpCache": {},
-  "consecutiveFailures": 1,
+  "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,

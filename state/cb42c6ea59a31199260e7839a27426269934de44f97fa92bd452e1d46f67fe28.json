@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.bunkyo.lg.jp/chuumoku/chuumoku.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T23:45:32.3794576+00:00",
+  "updatedUtc": "2026-12-28T06:07:20.4322139+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022308a-6635831debfa4\u0022",
-    "lastModifiedUtc": "2026-12-24T02:45:05Z"
+    "eTag": "\u0022308a-663a6fc128455\u0022",
+    "lastModifiedUtc": "2026-12-28T00:45:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

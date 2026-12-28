@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.gifu.lg.jp/page/203.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-27T23:45:25.3081076+00:00",
+  "updatedUtc": "2026-12-28T06:07:15.1760749+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -49,8 +49,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022b242-663a3f3dbfcb0\u0022",
-    "lastModifiedUtc": "2026-12-27T21:08:02Z"
+    "eTag": "\u0022b242-663a8fbcd648b\u0022",
+    "lastModifiedUtc": "2026-12-28T03:08:10Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
