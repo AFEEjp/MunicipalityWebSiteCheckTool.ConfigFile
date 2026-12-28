@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.taito.lg.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-28T06:07:38.0606762+00:00",
+  "updatedUtc": "2026-12-28T16:24:03.3427723+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022d8dd-663ab65ff5e5b\u0022",
-    "lastModifiedUtc": "2026-12-28T06:01:02Z"
+    "eTag": "\u0022d8eb-663b2f13fde57\u0022",
+    "lastModifiedUtc": "2026-12-28T15:01:03Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

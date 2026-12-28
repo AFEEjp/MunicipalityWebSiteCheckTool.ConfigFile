@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.soka.saitama.jp/li/020/news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-28T06:07:33.5118757+00:00",
+  "updatedUtc": "2026-12-28T16:23:57.9604156+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-28T00:00:51Z"
+    "lastModifiedUtc": "2026-12-28T06:32:19Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.sendai.jp/kochotoke-kocho/shise/koho/kocho/sonota/comment/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-28T06:07:13.4412405+00:00",
+  "updatedUtc": "2026-12-28T16:23:31.4647474+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -42,7 +42,7 @@
     }
   ],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-25T01:00:14Z"
+    "lastModifiedUtc": "2026-12-28T15:30:05Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

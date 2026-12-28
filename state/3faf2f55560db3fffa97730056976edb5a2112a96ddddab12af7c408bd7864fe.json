@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.shizuoka.lg.jp/s3247/s007189.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-28T06:07:31.059221+00:00",
+  "updatedUtc": "2026-12-28T16:23:54.299423+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -35,8 +35,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00227023-663766130092f\u0022",
-    "lastModifiedUtc": "2026-12-25T14:45:48Z"
+    "eTag": "\u002271b9-663b2b8fa93cc\u0022",
+    "lastModifiedUtc": "2026-12-28T14:45:19Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
