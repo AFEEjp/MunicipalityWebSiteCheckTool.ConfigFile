@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.matsudo.chiba.jp/rss_news.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-28T16:23:56.6207218+00:00",
+  "updatedUtc": "2026-12-29T01:02:54.4170686+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-28T16:00:04Z"
+    "lastModifiedUtc": "2026-12-29T01:00:01Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

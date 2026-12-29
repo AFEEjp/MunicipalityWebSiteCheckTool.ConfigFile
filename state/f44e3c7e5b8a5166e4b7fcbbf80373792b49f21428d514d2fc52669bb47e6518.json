@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.nagasaki.jp/doc/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-28T16:24:07.4937706+00:00",
+  "updatedUtc": "2026-12-29T01:03:01.9591788+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,7 +14,7 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00222f8fd-663b2f2077b64-gzip\u0022",
+    "eTag": "\u00222f8fd-663b2f2077b64\u0022",
     "lastModifiedUtc": "2026-12-28T15:01:16Z"
   },
   "consecutiveFailures": 0,
@@ -22,11 +22,7 @@
   "rssHtmlLastNotifiedCount": 0,
   "consecutiveFailureLastNotifiedCount": 0,
   "urlMigration": {
-    "currentFingerprint": "migration-link|207227eb5fea68911e37bd241067e5cfc6aef982b16582339976252087cfe36b",
-    "consecutiveCount": 2,
-    "lastReason": "migration-link",
-    "lastCandidateUrl": "https://www.pref.nagasaki.jp/doc/56848.html",
-    "lastConfidence": "medium",
+    "consecutiveCount": 0,
     "lastNotifiedFingerprint": "migration-link|207227eb5fea68911e37bd241067e5cfc6aef982b16582339976252087cfe36b",
     "lastNotifiedUtc": "2026-12-28T16:24:07.4936643+00:00"
   }

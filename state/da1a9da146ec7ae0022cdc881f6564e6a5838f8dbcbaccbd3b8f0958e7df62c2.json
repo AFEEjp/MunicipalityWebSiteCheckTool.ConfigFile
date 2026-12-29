@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.shinagawa.tokyo.jp/kusei/kohokocho/1006648/1006650/1006651/index.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-28T16:23:37.0759948+00:00",
+  "updatedUtc": "2026-12-29T01:02:40.3057244+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u0022c963-663b31a21148b\u0022",
-    "lastModifiedUtc": "2026-12-28T15:12:28Z"
+    "eTag": "\u0022c963-663b9bcd52c76\u0022",
+    "lastModifiedUtc": "2026-12-28T23:07:28Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

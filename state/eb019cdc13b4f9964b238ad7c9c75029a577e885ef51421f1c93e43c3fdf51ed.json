@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.chiba.lg.jp/homepage/shinchaku/shinchaku.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-28T16:23:56.0927403+00:00",
+  "updatedUtc": "2026-12-29T01:02:53.7826146+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00227d85-663b2f116e515\u0022",
-    "lastModifiedUtc": "2026-12-28T15:01:00Z"
+    "eTag": "\u00227d85-663b61fac8c14\u0022",
+    "lastModifiedUtc": "2026-12-28T18:48:46Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
