@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.city.hiroshima.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-29T08:14:23.7299492+00:00",
+  "updatedUtc": "2026-12-29T17:11:24.5860188+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u002282e5-663c14833e94b\u0022",
-    "lastModifiedUtc": "2026-12-29T08:07:31Z"
+    "eTag": "\u002282e5-663c86816e9cb\u0022",
+    "lastModifiedUtc": "2026-12-29T16:37:31Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
