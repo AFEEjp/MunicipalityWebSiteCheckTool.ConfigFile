@@ -2,12 +2,12 @@
   "version": 1,
   "feedUrl": "https://www.pref.oita.jp/site/public-comment/list21971-27248.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-30T11:47:19.5399361+00:00",
+  "updatedUtc": "2026-12-30T21:11:18.2782747+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "eTag": "\u00224c44-663d84348f3b3\u0022",
-    "lastModifiedUtc": "2026-12-30T11:32:33Z"
+    "eTag": "\u00224c44-663e03eac2cc8\u0022",
+    "lastModifiedUtc": "2026-12-30T21:03:55Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

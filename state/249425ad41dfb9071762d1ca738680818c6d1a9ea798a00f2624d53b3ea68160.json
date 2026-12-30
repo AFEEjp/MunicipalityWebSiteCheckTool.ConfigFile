@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.pref.kagawa.lg.jp/news.rss",
   "feedType": "rss",
-  "updatedUtc": "2026-12-30T11:47:56.1196035+00:00",
+  "updatedUtc": "2026-12-30T21:11:56.0878406+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -21,8 +21,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u00225ceb-663d74451c7fa\u0022",
-    "lastModifiedUtc": "2026-12-30T10:21:15Z"
+    "eTag": "\u00225ceb-663db75ac527c\u0022",
+    "lastModifiedUtc": "2026-12-30T15:21:23Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
