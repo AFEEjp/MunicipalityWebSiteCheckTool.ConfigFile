@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.katsushika.lg.jp/opinions/1009924.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-29T22:42:32.2462152+00:00",
+  "updatedUtc": "2026-12-30T03:28:39.8083222+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -28,8 +28,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022f51f-663c749ad0164\u0022",
-    "lastModifiedUtc": "2026-12-29T15:17:25Z"
+    "eTag": "\u0022f51f-663d159a4cdc9\u0022",
+    "lastModifiedUtc": "2026-12-30T03:17:43Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

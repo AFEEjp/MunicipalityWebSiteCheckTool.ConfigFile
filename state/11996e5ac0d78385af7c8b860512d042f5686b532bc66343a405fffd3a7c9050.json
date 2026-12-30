@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.town.tarui.lg.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-29T22:42:47.9707748+00:00",
+  "updatedUtc": "2026-12-30T03:28:51.6445915+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-29T22:30:37Z"
+    "lastModifiedUtc": "2026-12-30T03:15:40Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
