@@ -2,11 +2,11 @@
   "version": 1,
   "feedUrl": "https://www.city.kanonji.kagawa.jp/rss/10/list1.xml",
   "feedType": "rss",
-  "updatedUtc": "2026-12-31T01:00:44.4592066+00:00",
+  "updatedUtc": "2026-12-31T07:55:18.1725039+00:00",
   "maxSeen": 500,
   "seen": [],
   "httpCache": {
-    "lastModifiedUtc": "2026-12-31T00:46:08Z"
+    "lastModifiedUtc": "2026-12-31T07:46:07Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,

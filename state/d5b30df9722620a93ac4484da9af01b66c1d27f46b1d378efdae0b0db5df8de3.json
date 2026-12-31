@@ -2,7 +2,7 @@
   "version": 1,
   "feedUrl": "https://www.city.kumamoto.jp/new_list.html",
   "feedType": "html",
-  "updatedUtc": "2026-12-31T01:00:20.2958074+00:00",
+  "updatedUtc": "2026-12-31T07:54:55.7435373+00:00",
   "maxSeen": 500,
   "seen": [
     {
@@ -14,8 +14,8 @@
     }
   ],
   "httpCache": {
-    "eTag": "\u0022aacdcc746e98dd1:0\u0022",
-    "lastModifiedUtc": "2026-12-30T15:00:06Z"
+    "eTag": "\u00226dcbf544f598dd1:0\u0022",
+    "lastModifiedUtc": "2026-12-31T07:05:08Z"
   },
   "consecutiveFailures": 0,
   "rssHtmlMismatchCount": 0,
